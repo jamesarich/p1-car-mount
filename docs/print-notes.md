@@ -8,7 +8,11 @@ One printed frame with direct bulkhead antenna mounting and no fasteners for the
 - Both pylons share one rear recess: a short 10 mm cable exit, a long gentle taper above a curved bowl, and a rounded crown, rounded in plan at its forward end to follow the outside wall. The N-type chamber is 26 mm wide with its bowl near the bed; the stock chamber is 14 mm wide with its bowl floor at Z=22 mm. The build rejects any sampled radial wall under 4 mm (104 front/side samples per N-type frame and coupon, 65 on the stock frame). These are sampled thicknesses, not a strength rating.
 - The stock RP-SMA jack mounts from below: its hex body, flat washer and toothed lock washer sit in a Ø11.4 mm round pocket under the 2.5 mm D-flat roof, which keys it against turning, and the nut tightens on top.
 - The lower rear face retreats to clear the modeled cable bend.
-- The underside node-screw pockets follow the full ±3 mm shank-slot travel. Their 18 × 24 mm capsule entrances bevel down to 16 × 22 mm at the flat bearing shoulder; the bearing web is 2 mm.
+- The front air dam curves up into a 112 mm wide cowl, and the pylon's roof extends forward as a flush visor. Both lips reach 3 mm over the panel frame with 1.5 mm above it for foam. They are catches: with no foam the node meets a lip after about 1° of rocking. The channel behind the cowl drains at its open ends.
+- The cowl leaves 4.8 mm in front of the seated node, 1.8 mm more than the pylon lip needs, so the node can go in after some print shrinkage. Slot travel is 2.5 mm each way, less than the lip's reach, so a node with loose screws still cannot leave the lip.
+- Four 40 × 22 mm rests on the crossbar and spine sit 1.5 mm under the node's box, for 1/16" solid rubber. They widen its support from the 44 × 70 mm hub pad to 104 × 138 mm. The underside of the box has not been measured; trim a pad that lands on a label or a raised feature.
+- A crossbar joins the middle feet through the hub. In a linear 2 mm voxel model of the solid N-type frame, held at the six magnet faces with a torque on the hub, the 1.1 frame twists 41% less than 1.0 about the left-right axis and 86% less about the front-rear axis. The model ignores infill, layer adhesion and magnet grip.
+- The underside node-screw pockets follow the full ±2.5 mm shank-slot travel. Their 21.5 × 26.5 mm capsule entrances bevel down to 19.5 × 24.5 mm at the flat bearing shoulder; the bearing web is 5.175 mm, so a 3/8" screw reaches as far into the node as a 1/4" screw did through the 2 mm web of 1.0.
 - The rear grips are curved finger scoops under level rear bosses, each boss a single rounded solid with no underside shelf.
 - N-type nut capture is slotless: a Ø21.1 mm washer passage with six hex corner stops. Rotation checks include hypothetical nut corner diameters of 21.5 and 21.3 mm at lateral offsets −0.3/0/+0.3 mm. Those are sensitivity tests, not measured hardware specifications.
 - OpenSCAD's fast preview can show a stray line on the front air dam; the evaluated and exported solid has none. Preview evaluates the mount before display.
@@ -25,7 +29,7 @@ One printed frame with direct bulkhead antenna mounting and no fasteners for the
 | `p1-coupon-rear-right-foot.stl` | Right rear foot and grip |
 | `p1-coupon-rear-left-foot.stl` | Left rear foot and grip |
 
-Coupons are test pieces, not assembly parts; the pylon coupon is N-type only. The N-type frame is 200 × 241.5 × 68 mm and the stock frame is 200 × 231.6 × 68 mm. Center it on the bed and reserve space for the brim and supports; the 256 mm bed allowance includes a 4 mm brim and at least 1 mm edge margin on each side.
+Coupons are test pieces, not assembly parts; the pylon coupon is N-type only. The N-type frame is 200 × 253.6 × 71 mm and the stock frame is 200 × 242.6 × 71 mm. Center it on the bed: the N-type cowl ends about 1 mm from the edge of the 256 mm bed. It leans out above the first layer, which keeps room for the 4 mm brim.
 
 ## Printing and supports
 
@@ -34,23 +38,28 @@ Print feet down in the exported orientation. Start with ASA at 0.2 mm layers, si
 The complete frame needs selective support or bridging:
 
 - Beneath the flat washer-bearing ledge and small nut-pocket shoulders (N-type) or the body-pocket ceiling (stock). Keep supports removable through the rear opening and avoid damaging the corner stops during cleanup.
+- The undersides of the cowl lip and the pylon lip.
 - The two node-screw bearing ceilings. Their enlarged access pockets accommodate tool travel but still have flat bearing shoulders.
 - The rounded pylon crown, where the slicer shows shallow overhangs. Remove these supports through the upper opening; the 10 mm lower cable exit is not the removal route.
 - The magnet foot bearing faces are flat and their vertical stud holes have first-layer lead-ins, so the feet need no support.
 
-The horizontal-section audit is a geometry check, not a sliced toolpath. The N-type frame has been printed, fits and assembles as described; the stock frame has not been printed. Print the pylon coupon first for N-type fit and support cleanup, and the seat coupon to confirm the actual screw heads and socket reach both ends of the slots.
+The horizontal-section audit is a geometry check, not a sliced toolpath. The 1.0 N-type frame was printed and fit; no 1.1 frame and no stock frame has been printed. Print the pylon coupon first for N-type fit and support cleanup, and the seat coupon to confirm the actual screw heads and socket reach both ends of the slots.
 
 ## Assembly
 
 Stock frame: remove the bulkhead nut, leaving the flat washer and the toothed lock washer on the body. The cable's node-end plug is wider than the Ø6.8 bore, so work from inside: bring the bulkhead end up through the rear recess and push its thread up through the D-flat bore until both washers and the hex body seat in the pocket under the roof. Fit the nut on top and tighten with an 8 mm wrench, then screw on the antenna. Lead the cable down through the recess and out of the rear opening to the node's jack.
 
-N-type frame: remove the connector nut and washer. Feed the cable through the antenna bore from above and slip the washer, then nut, onto the free cable end. Bring each into the rear chamber below the threaded shank, roughly 44 mm above the frame bed, and raise it on the connector axis. The washer passes upward through the round relief and rests beneath the roof.
+N-type frame: remove the connector nut and washer. Feed the cable through the antenna bore from above and slip the washer, then nut, onto the free cable end. Bring each into the rear chamber below the threaded shank, roughly 47 mm above the frame bed, and raise it on the connector axis. The washer passes upward through the round relief and rests beneath the roof.
 
 Start the nut on the thread with its corners aligned to the pocket, turning the connector from above as needed while its cable is free to rotate. Tighten before connecting the cable to the node. Confirm capture with the actual nut in the coupon; do not force or over-tighten the small printed stops. Fit the antenna onto the metal coupling afterward.
 
-The underside access slots accept the modeled Ø15 mm tool envelope at all three tested positions. Confirm the actual socket diameter and supplied screw head. A 1/4" screw through the 2 mm bearing web bottoms in the node's inserts before it clamps: the built frame needed about two flat washers under the front screw head and one under the rear. Add washers until each screw tightens on the node without bottoming.
+The underside access slots accept the modeled Ø15 mm tool envelope at all three tested positions. Confirm the actual socket diameter and supplied screw head. Use 3/8" button head screws. A bare screw bottoms in the node's inserts before it clamps: the 1.0 frame, with the same screw reach, needed about two flat washers under the front screw head and one under the rear, which left the front screw less than one turn of thread. Measure each insert's depth and size the washers from it, as in the README's assembly step 4.
+
+Node, either frame: stick 2 mm foam under both lips and 1/16" solid rubber on the four rests. Nothing snaps or needs force. Tip the node nose down, push the front edge fully under the cowl lip, lower the rear past the pylon lip and slide the node back about 4.5 mm onto the screw slots.
 
 ## Dimensions and limits
+
+The lips are set from the datasheet case size, 191.2 × 201.2 × 42.1 mm. The rear photo shows a slightly raised band in the middle of the rear panel edge; its height has not been measured, so trim the foam there if the lip is tight.
 
 The bulkhead envelope is provisional: shank Ø15.875 mm, 15 mm panel-thread length, flange Ø24 mm, nut 19.1 mm across flats × 2.82 mm thick, and washer Ø20.5 × 1.1 mm. The straight antenna bore is Ø16.475 mm with a 0.4 mm entrance chamfer. The washer passage has 0.3 mm radial allowance. Confirm nut corners as well as flats: small or heavily rounded corners can defeat capture even if the nut fits.
 
@@ -65,4 +74,4 @@ python3 tools/check_parameters.py
 python3 tools/build_models.py
 ```
 
-The build uses a recent OpenSCAD nightly with the Manifold backend from PATH and publishes exports only after geometry checks pass. `BUILD-MANIFEST.json` records source and mesh hashes, topology/bounds, source-level interference checks, exported bore and hardware insertion probes, screw/tool travel, rounded-nut rotation stops, lower-pylon and root sections, front/side radial wall thickness, and downward-face measurements. Source interference checks run as two unions (N-type and stock); each union must be empty, so every constituent check must be empty. `docs/validation.md` summarizes the measured results.
+The build uses a recent OpenSCAD nightly with the Manifold backend from PATH and publishes exports only after geometry checks pass. `BUILD-MANIFEST.json` records source and mesh hashes, topology/bounds, source-level interference checks, node insertion and rocking checks, solid seat-pad sections, exported bore and hardware insertion probes, screw/tool travel, rounded-nut rotation stops, lower-pylon and root sections, front/side radial wall thickness, and downward-face measurements. Source interference checks run as two unions (N-type and stock); each union must be empty, so every constituent check must be empty. `docs/validation.md` summarizes the measured results.

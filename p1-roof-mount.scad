@@ -6,6 +6,10 @@
 // down. The rails follow the node's tilted box face. The front rail is a wedge
 // to the panel's edge. A swept pylon behind the rear rail carries the antenna
 // on its bulkhead connector, held by the bulkhead nut and washer.
+// The front air dam rises into a cowl whose lip, with one on the pylon, reaches
+// over the panel frame, so the node cannot pitch on its two screws. A crossbar
+// joins the middle feet through the hub, and four rubber-topped rests carry
+// the node's box near its edges.
 // Both variants share the tapered rear recess. N-type (antenna = "alfa"): the
 // nut and washer are trapped under the roof and the connector turns from above.
 // Stock: the front-mount RP-SMA jack's hex body and its two washers sit in a
@@ -13,7 +17,8 @@
 // leaves through the recess.
 //
 // +Y is the front of the car. The node's port end faces the pylon.
-// Assembly: nylocs in, nylon up; node on with blue threadlocker; magnets.
+// Assembly: nylocs in, nylon up; node front edge deep under the cowl, rear
+// edge down past the pylon lip, slide back; screws with blue threadlocker; magnets.
 // Remove by the scallops under the rear bosses, one corner first, never by the node.
 //
 // Print flat. ASA, light color, 6 walls, 40% infill, 4 mm brim; support the
@@ -27,9 +32,9 @@ part = "mount"; // [mount, coupon, foot_coupon, rear_foot_coupon, rear_left_foot
 show_node = false;   // preview only
 
 /* [Hidden] */
-version = "1.0";
+version = "1.1";
 bed = 256;
-brim = 4;            // reserved on every side, plus 1 mm bed-edge margin
+brim = 4;            // reserved around the first layer, plus 1 mm bed-edge margin
 
 /* [Node, from the datasheet] */
 case_w = 191.2;
@@ -43,16 +48,17 @@ insert_offset = 11.5;    // insert midpoint forward of the box center, away from
 box_w = 110;
 box_l = 141;
 box_c_y = 0;             // box is centered on the panel
-screw_slot = 6;          // screw holes are slots this long along Y; covers 36.5 to 42.5 mm insert spacing
+screw_slot = 5;          // screw holes are slots this long along Y; covers 36.5 to 41.5 mm insert spacing
 
 /* [Seat] */
 tilt = 4;
 pad = [44, 70];
 pad_r = 6;
-screw_web = 2;
+screw_web = 5.175;   // 3/8" screws reach as far into the node as 1/4" ones through 2 mm
 screw_hole = 6.8;
-screw_access_d = 18;
-screw_access_bevel = 1; // 45-degree approach to a 16 mm bearing opening
+screw_access_d = 21.5;
+screw_access_bevel = 1; // 45-degree approach to a 19.5 mm bearing opening
+screw_stack = 2 * 1.6 + 3.4; // two washers and a button head, kept above the frame's underside
 
 /* [Magnet feet; measure stud_len] */
 magnet_d = 43;
@@ -81,11 +87,27 @@ ramp_t = 2.5;
 dam_h = 24;          // front lip, closing the gap under the panel's skirt; the skirt underside is ~30 mm above the box face at the rim
 scallop = [24, 12, 8];   // width, height, depth
 
+/* [Panel lips; they hold the panel frame down at both ends] */
+lip_over = 3;        // reach over the panel frame, node in place
+lip_gap = 1.5;       // above the panel frame, for a 2 mm foam strip
+lip_t = 5;
+entry_slide = lip_over + 1.5; // node goes in this far forward; 1.5 mm to spare past the pylon lip, for print shrinkage
+cowl_wall = 4;
+cowl_half_w = 56;
+cowl_corner_r = 16;  // upper corners, seen from the front
+cowl_plan_r = 5.5;    // vertical front corners
+cowl_fillet = 1.5;   // inside corners of the wall
+
+/* [Node rests; the box face sits 1.5 mm above them, on 1/16" solid rubber] */
+rest = [40, 22];     // across and along each rail
+rest_x = 41;
+rest_y = 58;
+
 /* [Antenna pylon] */
 // stock: Seeed's rod on the stock RP-SMA bulkhead cable.
 // alfa: ALFA AOA-915-5ACM (N male) on an RP-SMA to N-female bulkhead cable.
 antenna = "alfa"; // [stock, alfa]
-fin_clear = 3;       // pylon roof above the panel's rear top edge, so the whip stands clear of the node
+fin_clear = 6;       // pylon roof above the panel's rear top edge; the lip is flush with it
 fin_base_l = 26;
 alfa = antenna == "alfa";
 // The antenna screws directly onto the metal bulkhead connector. No loose
@@ -175,17 +197,28 @@ foot_top = function(y) max(rail_t(y), nut_top);
 front_y = function(x) foot_y + bow * (1 - pow(x / foot_x, 2));
 rear_y = function(x) -front_y(x);
 
-pylon_gap = 11.5;  // pylon set back from the rail's rear face, clear of the panel's rear edge with the node 3 mm back in its screw slots
+pylon_gap = 11.5;  // pylon set back from the rail's rear face, clear of the panel's rear edge with the node back in its screw slots
 fin_front = tail_y - rail_r - pylon_gap;
 fin_back = fin_front - fin_base_l;
 hole_y = alfa ? -124 : fin_back + fin_top_l / 2;
 pylon_reach = tail_y + 2;             // loft base front Y, buried in the rear rail
 slot = [alfa ? 26 : 14, 12, hole_y - fin_back + 12];
 slot_z = fin_h - fin_wall - trap_h - slot[1];
+// Top edge of the panel frame, [y, z] in the frame's coordinates at panel station l.
+panel_top = function(l) [seat_c[1] + (l - seat_c[1]) * cos(tilt) + case_h * sin(tilt),
+                         seat_z - (l - seat_c[1]) * sin(tilt) + case_h * cos(tilt)];
+panel_front = panel_top(case_l / 2);
+panel_rear = panel_top(-case_l / 2);
+cowl_in = panel_front[0] + entry_slide + 0.3;   // inner face of the cowl
+cowl_out = cowl_in + cowl_wall;
+cowl_top = panel_front[1] + lip_gap + lip_t;
+rear_lip_tip = panel_rear[0] + lip_over;
 nose_edge = alfa ? case_l / 2 - 2 : case_l / 2 + 0.5;
-y_max = max(foot_y + boss_r, foot_y + bow + rail_r, nose_edge + ramp_t / 2);
+base_y_max = max(foot_y + boss_r, foot_y + bow + rail_r, nose_edge + ramp_t / 2);
+y_max = max(base_y_max, cowl_out);
 y_min = min(-foot_y - boss_r, tail_y - rail_r, hole_y - pylon_r);
 length = y_max - y_min;
+base_length = base_y_max - y_min;   // the cowl leans out above the first layer
 width = 2 * (foot_x + boss_r);
 drop_z = alfa ? fin_h - n_thread : fin_h - fin_wall - s_stack - s_body_h - s_ferrule_h; // free cable starts here
 cable_low_z = drop_z - drop_straight - bend_r - free_cable_d / 2 - cable_clear;
@@ -204,8 +237,15 @@ assert(!alfa || n_washer[0] + 2 * n_washer_clear + 0.8 < n_nut_af / cos(30),
   "washer passage removes nut corner engagement; recheck hardware dimensions");
 assert(!alfa || fin_h - n_thread < slot_z + slot[1] - n_nut_h, "connector thread ends above the chamber; the nut cannot be started");
 assert(hole_y < -case_l / 2 - 8, "whip would sit under the panel frame");
-assert(length + 2 * brim + 2 <= bed && width + 2 * brim + 2 <= bed,
-  str("frame plus brim/edge margin exceeds ", bed, " mm: ", width, " x ", length));
+assert(base_length + 2 * brim + 2 <= bed && width + 2 * brim + 2 <= bed,
+  str("frame plus brim/edge margin exceeds ", bed, " mm: ", width, " x ", base_length));
+assert(length + 2 <= bed, str("cowl leaves no bed-edge margin: ", length));
+assert(seat_z - drop(seat_c[1] + insert_spacing / 2 + screw_slot / 2) - screw_web >= screw_stack,
+  "front screw head would stand below the frame");
+assert(rest_x + rest[1] / 2 <= box_w / 2 && rest_y + rest[1] / 2 <= box_l / 2, "a rest reaches past the node's box");
+assert(fin_h - panel_rear[1] - lip_gap >= 4.5, "pylon lip is too thin");
+assert(entry_slide > lip_over, "node cannot drop past the pylon lip");
+assert(lip_over > screw_slot / 2, "a loose node could slide out from under the pylon lip");
 assert(floor_t - recess >= foot_web_min, "stud/nut stack leaves too little plastic: use longer studs or shorter nuts");
 assert(recess >= 0 && stud_leadin >= 0 && stud_leadin < floor_t - recess - 1 && nut_leadin >= 0 && nut_leadin <= 1.5,
   "invalid magnet recess or stud-hole lead-in; retain at least 1 mm straight bore");
@@ -272,6 +312,7 @@ module ring() {
   }
   polyrail([for (k = [0 : 16]) [0, front_y(0) - (front_y(0) - tail_y) * k / 16]]);
   rail([0, tail_y], [0, hole_y + 6]);   // spine ends inside the pylon root
+  rail([-foot_x, 0], [foot_x, 0]);      // crossbar, through the hub
 }
 
 module nose_wedge() {
@@ -281,12 +322,93 @@ module nose_wedge() {
   }
 }
 
+// One horizontal slice: rounded plan corners, front and rear radii separate.
+module plan_slice(z, w, back, front, rf0, rb0) {
+  rf = min(rf0, (front - back) / 2);
+  rb = min(rb0, (front - back) / 2);
+  translate([0, 0, z]) linear_extrude(0.02) hull() for (s = [-1, 1]) {
+    translate([s * (w - rf), front - rf]) circle(r = rf, $fn = 64);
+    translate([s * (w - rb), back + rb]) circle(r = rb, $fn = 48);
+  }
+}
+function quarter(t) = 1 - sqrt(max(0, 1 - t * t));   // rolls an edge over as t goes 0 to 1
+
+// The air dam's outer face curves out from the bed, never past 45 degrees, up
+// past the panel's front edge and over it. The channel behind the wall drains
+// at its open ends. Only the lip's underside needs support. The clearance runs
+// from the seated node to its insertion position.
+module cowl() {
+  base = nose_edge + ramp_t / 2 - 0.6;
+  lean = cowl_out - base;
+  lean_h = 2.05 * lean;
+  round_over = 4;
+  lip_back = panel_front[0] - lip_over;
+  corner = cowl_corner_r;
+  half = function(z) cowl_half_w - corner * 0.8 * (1 - sqrt(max(0, 1 - pow(max(0, (z - cowl_top + corner) / corner), 2))));
+  roll = function(z) round_over * (1 - sqrt(max(0, 1 - pow(max(0, (z - cowl_top + round_over) / round_over), 2))));
+  face = function(z) base + lean * (1 - pow(max(0, 1 - z / lean_h), 2)) - roll(z);
+  difference() {
+    union() {
+      // Below the channel floor, back to the front rail; above it, wall and lip only.
+      hull() for (k = [0 : 24]) let(z = 0.3 + 31.7 * k / 24)
+        plan_slice(z, half(z), front_y(0), face(z), cowl_plan_r, 1);
+      hull() for (k = [0 : 40]) let(z = 22 + (cowl_top - 22.02) * k / 40)
+        plan_slice(z, half(z), lip_back + 0.75 * roll(z), face(z), cowl_plan_r, 4);
+    }
+    // Profile in the seat's plane, extruded across the car.
+    seat_frame() rotate([90, 0, 90]) linear_extrude(case_w + 2, center = true)
+      offset(r = cowl_fillet, $fn = 32) offset(delta = -cowl_fillet)
+        translate([-20, box_h - 0.5]) square([case_l / 2 + entry_slide + 0.3 - seat_c[1] + 20, case_h + lip_gap - box_h + 0.5]);
+  }
+}
+
+// Flat lands on the crossbar and spine; the box keep-out trims their tops.
+module node_rests() {
+  for (s = [-1, 1]) {
+    translate([s * rest_x, 0]) rest_block([rest[1], rest[0]]);
+    translate([0, s * rest_y]) rest_block(rest);
+  }
+}
+module rest_block(size) hull() for (sx = [-1, 1], sy = [-1, 1])
+  translate([sx * (size[0] / 2 - 6), sy * (size[1] / 2 - 6), 0]) {
+    cylinder(r = 6 - foot_chamfer, h = max_t);
+    translate([0, 0, foot_chamfer]) cylinder(r = 6, h = max_t);
+  }
+
+// Visor over the panel's rear edge, flush with the pylon's roof and tangent to
+// its sides. The connector flange seats behind it. The node may sit back in its
+// screw slots by half their length.
+module rear_lip() {
+  tip = rear_lip_tip - hole_y;
+  under = panel_rear[1] + lip_gap;
+  difference() {
+    translate([0, hole_y, 0]) intersection() {
+      hull() {
+        translate([0, 0, under - 20]) cylinder(r = pylon_r - 0.5, h = 1);
+        for (k = [-1 : 12]) let(e = k < 0 ? 0 : top_e * quarter(k / 12),
+                                z = k < 0 ? under - 4 : fin_h - top_e + (top_e - 0.02) * k / 12) {
+          translate([0, 0, z]) cylinder(r = pylon_r - e, h = 0.02);
+          plan_slice(z, pylon_r - e, 0, tip - e, 6, 1);
+        }
+      }
+      translate([-50, 0, 0]) cube([100, 50, 100]);
+    }
+    // Level underside: following the panel's tilt, the lip's tip would print first, in mid-air.
+    intersection() {
+      seat_frame() translate([-case_w / 2 - 1, -case_l / 2 - screw_slot / 2 - 0.5 - seat_c[1], -20])
+        cube([case_w + 2, case_l, case_h + 40]);
+      translate([-150, -200, 0]) cube([300, 200, under]);
+    }
+  }
+}
+
 module hub() {
   hull() {
     for (sx = [-1, 1], sy = [-1, 1]) {
       translate([seat_c[0] + sx * (pad[0] / 2 - pad_r), seat_c[1] + sy * (pad[1] / 2 + 4 - pad_r), 0]) cylinder(r = pad_r, h = 0.01);
+      // $fn = 24 leaves coplanar hull facets and a slit inside the exported pad.
       // Rounded top edges: spheres just under the seat plane, trimmed flat by the seat cut.
-      seat_frame() translate([sx * (pad[0] / 2 - pad_r), sy * (pad[1] / 2 - pad_r), -pad_r / 2]) sphere(r = pad_r / 2, $fn = 24);
+      seat_frame() translate([sx * (pad[0] / 2 - pad_r), sy * (pad[1] / 2 - pad_r), -pad_r / 2]) sphere(r = pad_r / 2, $fn = 32);
     }
   }
 }
@@ -385,7 +507,7 @@ module rear_recess() {
   // The bowl must start under the arched crown at the chamber's edge, or the
   // slice polygon folds over itself.
   zc = min(drop_z - drop_straight + 8, zt - recess_arch_drop - 2);
-  zb = alfa ? max(3, fin_h - 65) : s_recess_floor;
+  zb = alfa ? max(3, fin_h - 68) : s_recess_floor;
   curve = [for (k = [0 : 48]) bezier([yf, zc], [yf, zb + 10],
     [hole_y - 5, zb], [yb, zb], k / 48)];
   core_half_w = slot[0] / 2 - r;
@@ -429,27 +551,29 @@ module finger_scoop() {
 
 // OpenCSG draws stray lines on the cut dam/spine when displaying the nested
 // hulls directly. Evaluate only the preview; export/check CSG stays optimizable.
-module mount(include_pylon = true) {
-  if ($preview) render(convexity = 12) mount_solid(include_pylon);
-  else mount_solid(include_pylon);
+module mount(include_pylon = true, include_cowl = true) {
+  if ($preview) render(convexity = 12) mount_solid(include_pylon, include_cowl);
+  else mount_solid(include_pylon, include_cowl);
 }
 
-module mount_solid(include_pylon = true) {
+module mount_solid(include_pylon = true, include_cowl = true) {
   difference() {
     union() {
       ring();
       nose_wedge();
+      if (include_cowl) cowl();
+      node_rests();
       hub();
       for (f = feet)
         if (foot_top(f[1]) > rail_t(f[1]) + 0.5)
           hull() { sboss(f, boss_r); rpuck(f, foot_top(f[1]), nut_boss_r); }   // dome up to the pocket
         else sboss(f, boss_r);
-      if (include_pylon) fin();
+      if (include_pylon) { fin(); rear_lip(); }
     }
     // Nothing stands proud of the seat.
     seat_frame() translate([-pad[0] / 2 - 1, -pad[1] / 2 - 1, 0.01]) cube([pad[0] + 2, pad[1] + 2, 60]);
     // Keep-out under the node's box: 1.5 mm below its face over its whole
-    // footprint plus 5 mm (3 mm slot travel + 2 mm clearance), except the pad the box rests on.
+    // footprint plus 5 mm (insertion travel + 0.5 mm), except the pad the box rests on.
     seat_frame() difference() {
       translate([-box_w / 2 - 5, box_c_y - box_l / 2 - seat_c[1] - 5, -1.5]) cube([box_w + 10, box_l + 10, 60]);
       translate([-pad[0] / 2 - 0.5, -pad[1] / 2 - 0.5, -3]) cube([pad[0] + 1, pad[1] + 1, 10]);
@@ -487,8 +611,8 @@ module mount_solid(include_pylon = true) {
 coupon_z = 0; // full-height pylon coupon includes the reinforced lower cheeks
 module pylon_coupon() {
   translate([0, -hole_y, -coupon_z]) intersection() {
-    difference() { fin(); fin_cuts(); }
-    translate([-50, hole_y - 40, coupon_z]) cube([100, 100, 70]);
+    difference() { union() { fin(); rear_lip(); } fin_cuts(); }
+    translate([-50, hole_y - 40, coupon_z]) cube([100, 100, 80]);
   }
 }
 
@@ -496,8 +620,8 @@ module foot_coupon(rear = false, left = false) {
   fx = left ? -foot_x : foot_x;
   fy = rear ? -foot_y : foot_y;
   translate([-fx, -fy, 0]) intersection() {
-    // This crop is outside the pylon's X bounds; skip its expensive recess.
-    mount(include_pylon = false);
+    // The foot alone: no pylon, and no slice of the cowl beside it.
+    mount(include_pylon = false, include_cowl = false);
     translate([fx - boss_r - 1, fy - boss_r - 1, -1])
       cube([2 * boss_r + 2, 2 * boss_r + 2, dam_h + max_t]);
   }
@@ -552,10 +676,25 @@ module bulkhead_hardware() {
 }
 check_dy = 0;
 check_dz = 0;
+check_pitch = 0;
+// The node on its way in: front edge deep under the cowl, rear edge raised by
+// pitch degrees about the panel's front top edge.
+module node_entry(pitch) {
+  seat_frame() translate([0, case_l / 2 - seat_c[1] + entry_slide, case_h])
+    rotate([-pitch, 0, 0]) translate([0, -case_l / 2, -case_h]) p1_node();
+}
+// One end of a node rocked about X on its hub pad; the lips must stop it.
+module node_rocked(pitch) {
+  end = pitch > 0 ? -1 : 1;   // the end that rises
+  intersection() {
+    seat_frame() rotate([-pitch, 0, 0]) translate([0, -seat_c[1], 0]) p1_node();
+    translate([-150, end > 0 ? 85 : -185, 0]) cube([300, 100, 150]);
+  }
+}
 module node_body(dy = check_dy, dz = check_dz) {
   seat_frame() translate([0, -seat_c[1] + dy, dz]) {
-    translate([-box_w / 2, box_c_y - box_l / 2, 0]) cube([box_w, box_l, 60]);
-    translate([-case_w / 2, -case_l / 2, box_h]) cube([case_w, case_l, 60]);
+    translate([-box_w / 2, box_c_y - box_l / 2, 0]) cube([box_w, box_l, case_h]);
+    translate([-case_w / 2, -case_l / 2, box_h]) cube([case_w, case_l, case_h - box_h]);
   }
 }
 
@@ -564,7 +703,7 @@ module node_body(dy = check_dy, dz = check_dz) {
 module audit_checks() {
   intersection() { mount(); n_tail_clearance(); }
   intersection() { mount(); bulkhead_hardware(); }
-  for (dy = [-3, 0, 3]) {
+  for (dy = [-screw_slot / 2, 0, screw_slot / 2]) {
     intersection() { mount(); node_body(dy, 0); }
     intersection() { antenna_preview(); node_body(dy, 0); }
   }
@@ -589,6 +728,8 @@ else if (part == "cable_check") intersection() { mount(); n_tail_clearance(); }
 else if (part == "bulkhead_check") intersection() { mount(); bulkhead_hardware(); }
 else if (part == "antenna_node_check") intersection() { antenna_preview(); node_body(); }
 else if (part == "audit_checks") audit_checks();
+else if (part == "entry_check") intersection() { mount(); union() { for (a = [0 : 0.5 : 7]) node_entry(a); } }
+else if (part == "rock_check") intersection() { mount(); node_rocked(check_pitch); }
 else assert(false, str("Unknown part: ", part));
 
 echo(str("version ",version,"; one printed frame; bounds ",width," x ",length,

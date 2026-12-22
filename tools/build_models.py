@@ -6,6 +6,7 @@ STLs, which keep full precision for the zero-area facet check, and only after
 all renders and checks succeed.
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter, defaultdict
 import hashlib
 import json
@@ -81,7 +82,10 @@ def mesh_stats(path):
                     stack.append(vertex)
     bounds = [[min(v[j] for v in vertices) for j in range(3)],
               [max(v[j] for v in vertices) for j in range(3)]]
+    first_layer = [v for v in vertices if v[2] < .7]
     return {'triangles': len(vertices)//3, 'bounds': bounds,
+            'first_layer_size': [max(v[j] for v in first_layer)-min(v[j] for v in first_layer)
+                                 for j in range(2)] if first_layer else [0, 0],
             'size': [bounds[1][j]-bounds[0][j] for j in range(3)],
             'volume_mm3': volume, 'components': components,
             'near_zero_area_triangles': near_zero_area_triangles,
@@ -115,22 +119,37 @@ def main():
                 for p in (source, source.parent / 'p1-node-model.scad')},
                 'intersection_checks': [], 'exported_bore_checks': [],
                 'exported_hardware_access_checks': [], 'exported_nut_rotation_checks': [], 'mesh_checks': {}, 'models': {}}
-    with tempfile.TemporaryDirectory(prefix='.build-', dir=ROOT) as temp:
+    with tempfile.TemporaryDirectory(prefix='.build-', dir=ROOT) as temp, ThreadPoolExecutor(4) as pool:
         temp = Path(temp)
-        def render(path, antenna, part, extra=()):
+        def render_now(path, antenna, part, extra=()):
             command = [executable, '-o', str(path), '-D', f'antenna="{antenna}"',
                        '-D', f'part="{part}"', '-D', 'show_node=false', *extra, str(source)]
             result = subprocess.run(command, capture_output=True, text=True)
             if 'WARNING:' in result.stderr or 'ERROR:' in result.stderr:
                 raise RuntimeError(result.stderr)
             return result
+        # Start every independent render up front; the checks below collect them in order.
+        ahead = {}
+        def start(path, antenna, part, extra=()):
+            ahead[path] = pool.submit(render_now, path, antenna, part, extra)
+        def render(path, antenna, part, extra=()):
+            future = ahead.pop(path, None)
+            return future.result() if future else render_now(path, antenna, part, extra)
+        for antenna in ('alfa', 'stock'):
+            start(temp / f'intersection-{antenna}.stl', antenna, 'audit_checks')
+            start(temp / f'entry-{antenna}.stl', antenna, 'entry_check')
+            for pitch in (-1.2, 1.2):
+                start(temp / f'rock-{antenna}-{pitch}.stl', antenna, 'rock_check', ('-D', f'check_pitch={pitch}'))
+        for name, antenna, part in jobs:
+            start(temp / name, antenna, part)
         # Intersections must render empty. OpenSCAD may exit nonzero on an empty mesh.
         checks = []
+        half_slot = load('alfa', source)[0]['screw_slot'] / 2
         for antenna in ('alfa', 'stock'):
             override = () if antenna == 'alfa' else ('-D', 'antenna="stock"')
             checks.append(('cable_check', override))
             checks.append(('bulkhead_check', override))
-            for shift in (-3, 0, 3):
+            for shift in (-half_slot, 0, half_slot):
                 checks.append(('check', (*override, '-D', f'check_dy={shift}', '-D', 'check_dz=0')))
                 checks.append(('antenna_node_check', (*override, '-D', f'check_dy={shift}', '-D', 'check_dz=0')))
         # The source's audit_checks part unions the eight interference checks of
@@ -142,6 +161,21 @@ def main():
             if 'top level object is empty' not in result.stderr.lower():
                 raise RuntimeError(f'Expected empty {antenna} audit union:\n{result.stderr}')
             manifest['source_check_batches'].append(dict(antenna=antenna, result='empty'))
+        # The node must pass the cowl and the pylon lip on its way in, and a
+        # node rocked 1.2 degrees about X must hit the lip at the rising end.
+        manifest['node_capture_checks'] = []
+        for antenna in ('alfa', 'stock'):
+            result = render(temp / f'entry-{antenna}.stl', antenna, 'entry_check')
+            if 'top level object is empty' not in result.stderr.lower():
+                raise RuntimeError(f'{antenna}: node cannot be inserted:\n{result.stderr}')
+            manifest['node_capture_checks'].append(dict(antenna=antenna, test='insertion_0_to_7_degrees', result='empty'))
+            for pitch in (-1.2, 1.2):
+                output = temp / f'rock-{antenna}-{pitch}.stl'
+                result = render(output, antenna, 'rock_check', ('-D', f'check_pitch={pitch}'))
+                if result.returncode or 'top level object is empty' in result.stderr.lower():
+                    raise RuntimeError(f'{antenna}: no lip stops the node at {pitch} degrees:\n{result.stderr}')
+                manifest['node_capture_checks'].append(dict(antenna=antenna, test=f'rock_{pitch}_degrees',
+                    result='blocked', interference_mm3=mesh_stats(output)['volume_mm3']))
         for part, extra in checks:
             manifest['intersection_checks'].append({'part': part, 'overrides': list(extra),
                 'result': 'empty', 'batch': 'stock' if 'antenna="stock"' in extra else 'alfa'})
@@ -168,8 +202,11 @@ def main():
             if part in ('foot_coupon', 'rear_foot_coupon', 'rear_left_foot_coupon') and stats['elevated_downward_flat_area_mm2'] > .01:
                 raise ValueError(f'{name}: unexpected elevated flat underside; inspect a pocket ceiling or capped cut')
             params, _ = load(antenna, source)
-            if any(size + 2*params['brim'] + 2 > params['bed'] + .01 for size in stats['size'][:2]):
-                raise ValueError(f'{name}: actual mesh plus brim/edge margin exceeds bed: {stats["size"]}')
+            # The brim surrounds the first layer; the cowl leans out above it.
+            if (any(size + 2*params['brim'] + 2 > params['bed'] + .01 for size in stats['first_layer_size'])
+                    or any(size + 2 > params['bed'] + .01 for size in stats['size'][:2])):
+                raise ValueError(f'{name}: actual mesh plus brim/edge margin exceeds bed: '
+                                 f'{stats["size"]}, first layer {stats["first_layer_size"]}')
             if stats['bounds'][0][2] < -.001:
                 raise ValueError(f'{name}: geometry below build plate')
             if part in ('mount', 'coupon'):
