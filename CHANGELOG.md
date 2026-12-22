@@ -4,7 +4,8 @@
 
 After a month or two on a truck, the 1.0 N-type frame let the node rock about the left-right axis, and the washers under the two node screws started to break through the plastic. Not printed yet.
 
-- Two hooks on the front rail and a lip on the pylon hold the panel frame down at both ends. The node tips in under the hooks and slides back 4.5 mm.
+- The front air dam rises into a cowl with a lip over the panel frame, and a lip on the pylon holds the rear edge. The node tips in under the cowl and slides back 4.5 mm.
+- Four foam-topped rests on the crossbar and spine support the node's box near its edges.
 - Node screw seats are 5.2 mm thick instead of 2 mm and take washers up to 19 mm. They need 3/8" screws instead of 1/4".
 - A crossbar joins the middle feet through the hub.
 - The hub no longer has a thin internal slit along its left edge, which 1.0 exported in both frames and the seat coupon.

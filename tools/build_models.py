@@ -160,7 +160,7 @@ def main():
             if 'top level object is empty' not in result.stderr.lower():
                 raise RuntimeError(f'Expected empty {antenna} audit union:\n{result.stderr}')
             manifest['source_check_batches'].append(dict(antenna=antenna, result='empty'))
-        # The node must pass the hooks and the pylon lip on its way in, and a
+        # The node must pass the cowl and the pylon lip on its way in, and a
         # node rocked 1.2 degrees about X must hit the lip at the rising end.
         manifest['node_capture_checks'] = []
         for antenna in ('alfa', 'stock'):
@@ -201,7 +201,7 @@ def main():
             if part in ('foot_coupon', 'rear_foot_coupon', 'rear_left_foot_coupon') and stats['elevated_downward_flat_area_mm2'] > .01:
                 raise ValueError(f'{name}: unexpected elevated flat underside; inspect a pocket ceiling or capped cut')
             params, _ = load(antenna, source)
-            # The brim surrounds the first layer; the panel hooks lean out above it.
+            # The brim surrounds the first layer; the cowl leans out above it.
             if (any(size + 2*params['brim'] + 2 > params['bed'] + .01 for size in stats['first_layer_size'])
                     or any(size + 2 > params['bed'] + .01 for size in stats['size'][:2])):
                 raise ValueError(f'{name}: actual mesh plus brim/edge margin exceeds bed: '

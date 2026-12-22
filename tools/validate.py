@@ -51,7 +51,7 @@ def radial_walls(triangles, y, minimum=4, levels=(18, 24, 30, 36, 42, 48, 54, 60
                 if v0 <= 0 < v1 or v1 <= 0 < v0:
                     u = u0 - v0*(u1-u0)/(v1-v0)
                     # Ignore distant frame members crossed by the same ray.
-                    if 0 < u < 60:
+                    if 0 < u < 50:
                         hits.append(u)
             unique = []
             for u in sorted(hits):

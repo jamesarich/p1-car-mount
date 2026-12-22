@@ -2,7 +2,7 @@
   "openscad": "OpenSCAD version 2026.11.25-unstable",
   "version": "1.1",
   "source_sha256": {
-    "p1-roof-mount.scad": "fca04b93ecd4c9744c501b0dc77ba640e87320c5bda38b7ecb93eb722fb70e33",
+    "p1-roof-mount.scad": "3a9a57917b8cb9880451b8c0254c3d01f0ef2a7b4bfa31b4d5077bed2da1e369",
     "p1-node-model.scad": "bc72f5cf37ecba9f15331bdb6e1bdc2e26b64c3fb83ad066765c54823ae163fe"
   },
   "intersection_checks": [
@@ -251,10 +251,10 @@
   "mesh_checks": {
     "p1-roof-mount-n-type.stl": {
       "surface_areas_mm2": {
-        "other_sloping": 1573.880758688903,
-        "pylon_lip_horizontal": 235.7809883885097,
+        "other_sloping": 2084.4932557901984,
+        "pylon_lip_horizontal": 209.30402811088706,
         "pylon_horizontal": 147.5192478243758,
-        "pylon_sloping": 172.99629132276078
+        "pylon_sloping": 172.99629132276073
       },
       "screw_tool_access": [
         {
@@ -524,7 +524,7 @@
         {
           "z": 30,
           "angle": -15,
-          "radial_width_mm": 11.421794082011113
+          "radial_width_mm": 11.421794082011111
         },
         {
           "z": 30,
@@ -654,7 +654,7 @@
         {
           "z": 42,
           "angle": -15,
-          "radial_width_mm": 7.305606909347306
+          "radial_width_mm": 7.305606909347308
         },
         {
           "z": 42,
@@ -704,47 +704,47 @@
         {
           "z": 48,
           "angle": -60,
-          "radial_width_mm": 5.731653522161206
+          "radial_width_mm": 5.533882915446679
         },
         {
           "z": 48,
           "angle": -45,
-          "radial_width_mm": 6.684487070541456
+          "radial_width_mm": 6.423729979706172
         },
         {
           "z": 48,
           "angle": -30,
-          "radial_width_mm": 7.243268555152024
+          "radial_width_mm": 6.982919704837645
         },
         {
           "z": 48,
           "angle": -15,
-          "radial_width_mm": 7.215166261737016
+          "radial_width_mm": 7.145643740566882
         },
         {
           "z": 48,
           "angle": 0,
-          "radial_width_mm": 6.815014534271356
+          "radial_width_mm": 6.951115847923688
         },
         {
           "z": 48,
           "angle": 15,
-          "radial_width_mm": 7.215166261737011
+          "radial_width_mm": 7.145643740566886
         },
         {
           "z": 48,
           "angle": 30,
-          "radial_width_mm": 7.243268555152007
+          "radial_width_mm": 6.982919704837627
         },
         {
           "z": 48,
           "angle": 45,
-          "radial_width_mm": 6.684487070541461
+          "radial_width_mm": 6.42372997970617
         },
         {
           "z": 48,
           "angle": 60,
-          "radial_width_mm": 5.73165352216121
+          "radial_width_mm": 5.533882915446682
         },
         {
           "z": 48,
@@ -769,22 +769,22 @@
         {
           "z": 54,
           "angle": -60,
-          "radial_width_mm": 7.426257494570505
+          "radial_width_mm": 7.342103195048521
         },
         {
           "z": 54,
           "angle": -45,
-          "radial_width_mm": 10.373307668488831
+          "radial_width_mm": 9.789492537817491
         },
         {
           "z": 54,
           "angle": -30,
-          "radial_width_mm": 12.782186754798811
+          "radial_width_mm": 11.926266620185128
         },
         {
           "z": 54,
           "angle": -15,
-          "radial_width_mm": 10.635575940313686
+          "radial_width_mm": 10.63557594031368
         },
         {
           "z": 54,
@@ -799,17 +799,17 @@
         {
           "z": 54,
           "angle": 30,
-          "radial_width_mm": 12.782186754798804
+          "radial_width_mm": 11.926266620185128
         },
         {
           "z": 54,
           "angle": 45,
-          "radial_width_mm": 10.373307668488831
+          "radial_width_mm": 9.789492537817493
         },
         {
           "z": 54,
           "angle": 60,
-          "radial_width_mm": 7.4262574945705015
+          "radial_width_mm": 7.342103195048521
         },
         {
           "z": 54,
@@ -834,12 +834,12 @@
         {
           "z": 60,
           "angle": -60,
-          "radial_width_mm": 8.389193289611955
+          "radial_width_mm": 8.342769153593041
         },
         {
           "z": 60,
           "angle": -45,
-          "radial_width_mm": 12.645679849746243
+          "radial_width_mm": 12.478433265732983
         },
         {
           "z": 60,
@@ -869,12 +869,12 @@
         {
           "z": 60,
           "angle": 45,
-          "radial_width_mm": 12.645679849746239
+          "radial_width_mm": 12.478433265732983
         },
         {
           "z": 60,
           "angle": 60,
-          "radial_width_mm": 8.389193289611955
+          "radial_width_mm": 8.342769153593041
         },
         {
           "z": 60,
@@ -947,7 +947,7 @@
     },
     "p1-coupon-pylon.stl": {
       "surface_areas_mm2": {
-        "pylon_lip_horizontal": 235.7809883885097,
+        "pylon_lip_horizontal": 209.30402811088706,
         "pylon_horizontal": 147.5192478243758,
         "pylon_sloping": 172.99629132276073
       },
@@ -1202,7 +1202,7 @@
         {
           "z": 30,
           "angle": 15,
-          "radial_width_mm": 11.421794082011118
+          "radial_width_mm": 11.42179408201112
         },
         {
           "z": 30,
@@ -1267,7 +1267,7 @@
         {
           "z": 36,
           "angle": 15,
-          "radial_width_mm": 9.095274192516923
+          "radial_width_mm": 9.095274192516921
         },
         {
           "z": 36,
@@ -1332,7 +1332,7 @@
         {
           "z": 42,
           "angle": 15,
-          "radial_width_mm": 7.305606909347313
+          "radial_width_mm": 7.305606909347311
         },
         {
           "z": 42,
@@ -1372,47 +1372,47 @@
         {
           "z": 48,
           "angle": -60,
-          "radial_width_mm": 5.731653522161206
+          "radial_width_mm": 5.533882915446679
         },
         {
           "z": 48,
           "angle": -45,
-          "radial_width_mm": 6.684487070541458
+          "radial_width_mm": 6.423729979706177
         },
         {
           "z": 48,
           "angle": -30,
-          "radial_width_mm": 7.243268555152024
+          "radial_width_mm": 6.982919704837638
         },
         {
           "z": 48,
           "angle": -15,
-          "radial_width_mm": 7.215166261737002
+          "radial_width_mm": 7.145643740566888
         },
         {
           "z": 48,
           "angle": 0,
-          "radial_width_mm": 6.815014534271356
+          "radial_width_mm": 6.951115847923695
         },
         {
           "z": 48,
           "angle": 15,
-          "radial_width_mm": 7.21516626173702
+          "radial_width_mm": 7.145643740566886
         },
         {
           "z": 48,
           "angle": 30,
-          "radial_width_mm": 7.243268555152014
+          "radial_width_mm": 6.982919704837634
         },
         {
           "z": 48,
           "angle": 45,
-          "radial_width_mm": 6.684487070541461
+          "radial_width_mm": 6.42372997970617
         },
         {
           "z": 48,
           "angle": 60,
-          "radial_width_mm": 5.73165352216121
+          "radial_width_mm": 5.533882915446682
         },
         {
           "z": 48,
@@ -1437,17 +1437,17 @@
         {
           "z": 54,
           "angle": -60,
-          "radial_width_mm": 7.426257494570505
+          "radial_width_mm": 7.342103195048521
         },
         {
           "z": 54,
           "angle": -45,
-          "radial_width_mm": 10.373307668488833
+          "radial_width_mm": 9.78949253781749
         },
         {
           "z": 54,
           "angle": -30,
-          "radial_width_mm": 12.782186754798811
+          "radial_width_mm": 11.926266620185132
         },
         {
           "z": 54,
@@ -1457,27 +1457,27 @@
         {
           "z": 54,
           "angle": 0,
-          "radial_width_mm": 9.874650750057299
+          "radial_width_mm": 9.874650750057295
         },
         {
           "z": 54,
           "angle": 15,
-          "radial_width_mm": 10.635575940313682
+          "radial_width_mm": 10.635575940313679
         },
         {
           "z": 54,
           "angle": 30,
-          "radial_width_mm": 12.782186754798808
+          "radial_width_mm": 11.926266620185135
         },
         {
           "z": 54,
           "angle": 45,
-          "radial_width_mm": 10.373307668488833
+          "radial_width_mm": 9.78949253781749
         },
         {
           "z": 54,
           "angle": 60,
-          "radial_width_mm": 7.4262574945705015
+          "radial_width_mm": 7.342103195048525
         },
         {
           "z": 54,
@@ -1502,27 +1502,27 @@
         {
           "z": 60,
           "angle": -60,
-          "radial_width_mm": 8.389193289611955
+          "radial_width_mm": 8.342769153593041
         },
         {
           "z": 60,
           "angle": -45,
-          "radial_width_mm": 12.645679849746239
+          "radial_width_mm": 12.478433265732983
         },
         {
           "z": 60,
           "angle": -30,
-          "radial_width_mm": 14.884780439469022
+          "radial_width_mm": 14.884780439469015
         },
         {
           "z": 60,
           "angle": -15,
-          "radial_width_mm": 13.044563236694568
+          "radial_width_mm": 13.044563236694572
         },
         {
           "z": 60,
           "angle": 0,
-          "radial_width_mm": 12.240597990333882
+          "radial_width_mm": 12.240597990333878
         },
         {
           "z": 60,
@@ -1532,17 +1532,17 @@
         {
           "z": 60,
           "angle": 30,
-          "radial_width_mm": 14.884780439469022
+          "radial_width_mm": 14.884780439469019
         },
         {
           "z": 60,
           "angle": 45,
-          "radial_width_mm": 12.645679849746239
+          "radial_width_mm": 12.478433265732983
         },
         {
           "z": 60,
           "angle": 60,
-          "radial_width_mm": 8.389193289611955
+          "radial_width_mm": 8.342769153593041
         },
         {
           "z": 60,
@@ -1555,7 +1555,7 @@
           "radial_width_mm": 6.068448187794221
         }
       ],
-      "lower_channel_width_mm": 9.993332534951474,
+      "lower_channel_width_mm": 9.993332534951485,
       "lower_channel_section": {
         "z": 12,
         "y": -8
@@ -1621,8 +1621,8 @@
     },
     "p1-roof-mount-stock.stl": {
       "surface_areas_mm2": {
-        "other_sloping": 2583.8399317300386,
-        "pylon_lip_horizontal": 158.9145124965525,
+        "other_sloping": 2084.4932557901984,
+        "pylon_lip_horizontal": 132.3063929086728,
         "pylon_horizontal": 69.68235621581253,
         "pylon_sloping": 51.71844110433317
       },
@@ -1868,47 +1868,47 @@
         {
           "z": 48,
           "angle": -60,
-          "radial_width_mm": 6.147650550955068
+          "radial_width_mm": 5.942308862628759
         },
         {
           "z": 48,
           "angle": -45,
-          "radial_width_mm": 6.989077014627716
+          "radial_width_mm": 6.726472591971248
         },
         {
           "z": 48,
           "angle": -30,
-          "radial_width_mm": 7.606888196773255
+          "radial_width_mm": 7.31818869493938
         },
         {
           "z": 48,
           "angle": -15,
-          "radial_width_mm": 7.740048787678388
+          "radial_width_mm": 7.633374969245752
         },
         {
           "z": 48,
           "angle": 0,
-          "radial_width_mm": 7.511185959342157
+          "radial_width_mm": 7.643215698672307
         },
         {
           "z": 48,
           "angle": 15,
-          "radial_width_mm": 7.740048787678386
+          "radial_width_mm": 7.633374969245754
         },
         {
           "z": 48,
           "angle": 30,
-          "radial_width_mm": 7.606888196773255
+          "radial_width_mm": 7.31818869493938
         },
         {
           "z": 48,
           "angle": 45,
-          "radial_width_mm": 6.989077014627713
+          "radial_width_mm": 6.726472591971246
         },
         {
           "z": 48,
           "angle": 60,
-          "radial_width_mm": 6.147650550955068
+          "radial_width_mm": 5.942308862628763
         },
         {
           "z": 48,
@@ -1933,17 +1933,17 @@
         {
           "z": 54,
           "angle": -60,
-          "radial_width_mm": 6.686641193888408
+          "radial_width_mm": 6.643310335380375
         },
         {
           "z": 54,
           "angle": -45,
-          "radial_width_mm": 9.284873396424263
+          "radial_width_mm": 8.88870311375685
         },
         {
           "z": 54,
           "angle": -30,
-          "radial_width_mm": 12.015376003104649
+          "radial_width_mm": 11.129615583236237
         },
         {
           "z": 54,
@@ -1958,22 +1958,22 @@
         {
           "z": 54,
           "angle": 15,
-          "radial_width_mm": 10.630974094141049
+          "radial_width_mm": 10.630974094141052
         },
         {
           "z": 54,
           "angle": 30,
-          "radial_width_mm": 12.015376003104645
+          "radial_width_mm": 11.129615583236237
         },
         {
           "z": 54,
           "angle": 45,
-          "radial_width_mm": 9.284873396424263
+          "radial_width_mm": 8.88870311375685
         },
         {
           "z": 54,
           "angle": 60,
-          "radial_width_mm": 6.6866411938884065
+          "radial_width_mm": 6.643310335380375
         },
         {
           "z": 54,
@@ -1998,17 +1998,17 @@
         {
           "z": 60,
           "angle": -60,
-          "radial_width_mm": 7.23475049003985
+          "radial_width_mm": 7.188326351824091
         },
         {
           "z": 60,
           "angle": -45,
-          "radial_width_mm": 10.141769325406148
+          "radial_width_mm": 10.062566551993537
         },
         {
           "z": 60,
           "angle": -30,
-          "radial_width_mm": 13.919052646823967
+          "radial_width_mm": 13.919052646823964
         },
         {
           "z": 60,
@@ -2028,17 +2028,17 @@
         {
           "z": 60,
           "angle": 30,
-          "radial_width_mm": 13.919052646823967
+          "radial_width_mm": 13.919052646823964
         },
         {
           "z": 60,
           "angle": 45,
-          "radial_width_mm": 10.141769325406148
+          "radial_width_mm": 10.062566551993537
         },
         {
           "z": 60,
           "angle": 60,
-          "radial_width_mm": 7.23475049003985
+          "radial_width_mm": 7.188326351824091
         },
         {
           "z": 60,
@@ -2092,7 +2092,7 @@
     "p1-roof-mount-n-type.stl": {
       "antenna": "alfa",
       "part": "mount",
-      "triangles": 91666,
+      "triangles": 97192,
       "bounds": [
         [
           -100.0,
@@ -2102,7 +2102,7 @@
         [
           100.0,
           112.11970442533493,
-          70.9428291246295
+          70.94282912732216
         ]
       ],
       "first_layer_size": [
@@ -2112,19 +2112,19 @@
       "size": [
         200.0,
         253.61970442533493,
-        70.9428291246295
+        70.94282912732216
       ],
-      "volume_mm3": 472315.10105178825,
+      "volume_mm3": 499167.93607464136,
       "components": 1,
-      "near_zero_area_triangles": 7,
-      "elevated_downward_flat_area_mm2": 383.3002362128855,
-      "sha256": "5d1a68ac5cb26b320535e3dc2e9d3bffb621f80580e21753835c0d87645a808c",
+      "near_zero_area_triangles": 6,
+      "elevated_downward_flat_area_mm2": 356.82327593526287,
+      "sha256": "5b20db40c3ab0e76b43779eaeb23cd5791754427671f6c607619d58b895bc0b4",
       "render_attempts": 1
     },
     "p1-coupon-pylon.stl": {
       "antenna": "alfa",
       "part": "coupon",
-      "triangles": 38830,
+      "triangles": 39686,
       "bounds": [
         [
           -26.7171375,
@@ -2134,7 +2134,7 @@
         [
           26.7171375,
           44.452749999999995,
-          70.9428291246295
+          70.94282912732216
         ]
       ],
       "first_layer_size": [
@@ -2144,19 +2144,19 @@
       "size": [
         53.434275,
         61.952749999999995,
-        70.9428291246295
+        70.94282912732216
       ],
-      "volume_mm3": 68035.5622915352,
+      "volume_mm3": 67674.97187113803,
       "components": 1,
-      "near_zero_area_triangles": 5,
-      "elevated_downward_flat_area_mm2": 383.3002362128855,
-      "sha256": "a0cfdaf933230d3549a18ba439f4475e7606563ae43fb5b2297a2d50f76bf8cb",
+      "near_zero_area_triangles": 0,
+      "elevated_downward_flat_area_mm2": 356.82327593526287,
+      "sha256": "505a8c5e2d762e1de85c2d92f56b3619a66cbc6bdbe61ce12e43a93e81f1de79",
       "render_attempts": 1
     },
     "p1-coupon-front-foot.stl": {
       "antenna": "alfa",
       "part": "foot_coupon",
-      "triangles": 6336,
+      "triangles": 6338,
       "bounds": [
         [
           -25.0,
@@ -2178,17 +2178,17 @@
         49.0,
         24.0
       ],
-      "volume_mm3": 20880.468331439246,
+      "volume_mm3": 20880.46833143925,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "31c3961d63ca14e227a8737a44b01cf28c6a023a9d679dc7c54a9050b95c03a7",
+      "sha256": "91969319dc1ac7b6df73dacae6638d340e57a5cd34f9cfe3cc84b8c8f3dc3775",
       "render_attempts": 1
     },
     "p1-coupon-rear-right-foot.stl": {
       "antenna": "alfa",
       "part": "rear_foot_coupon",
-      "triangles": 7116,
+      "triangles": 7102,
       "bounds": [
         [
           -25.0,
@@ -2210,17 +2210,17 @@
         49.0,
         18.0
       ],
-      "volume_mm3": 31334.82762048283,
+      "volume_mm3": 31334.82762048282,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "8615d0d26b79c6c557a7ef968404871db1e32b8cdee820a70edadca9c925b4b9",
+      "sha256": "ae5b66ea312c493e7f47267fa7ed8183ff7a07f22d6400426d7146c9c674da93",
       "render_attempts": 1
     },
     "p1-roof-mount-stock.stl": {
       "antenna": "stock",
       "part": "mount",
-      "triangles": 83796,
+      "triangles": 89160,
       "bounds": [
         [
           -100.0,
@@ -2230,23 +2230,23 @@
         [
           100.0,
           112.11970442533493,
-          70.9428291246295
+          70.94282912732216
         ]
       ],
       "first_layer_size": [
         200.0,
-        227.67452458841848
+        228.7826105306288
       ],
       "size": [
         200.0,
         242.61970442533493,
-        70.9428291246295
+        70.94282912732216
       ],
-      "volume_mm3": 452855.9242363065,
+      "volume_mm3": 480456.2315372406,
       "components": 1,
       "near_zero_area_triangles": 0,
-      "elevated_downward_flat_area_mm2": 228.59686871236488,
-      "sha256": "1c5daf6c29b315a4a4955bb65cb1fe7a3b5678bb9ff67c41b50382c0a16e8663",
+      "elevated_downward_flat_area_mm2": 201.98874912448525,
+      "sha256": "3ee304c169902d3448ea60a2ac99d4037d1dfc1847590a6388e06081d0897281",
       "render_attempts": 1
     },
     "p1-coupon-rear-left-foot.stl": {
@@ -2274,11 +2274,11 @@
         49.0,
         18.0
       ],
-      "volume_mm3": 31334.82762048286,
+      "volume_mm3": 31334.827620482858,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "9c6550f412233c860280f9a8d5ad610a48410694268c050f8c48bd95b345ea5a",
+      "sha256": "35cf7b33cfe6df153947acb6b6a8d14869dbec446a2e13fdf0c79728eaea6f1f",
       "render_attempts": 1
     },
     "p1-coupon-seat.stl": {
@@ -2306,11 +2306,11 @@
         80.0,
         16.654721002782395
       ],
-      "volume_mm3": 35408.91081542078,
+      "volume_mm3": 35408.910815420786,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "c08ccc3a8c00d7ce8fc94e709f048020d08a6e65086935dc37f558cfed909504",
+      "sha256": "a9d4fd8563009f82dff8f2b7b1bd82fe0b7714f38f00b7a518f1d9c5d10dfd59",
       "render_attempts": 1
     }
   },
@@ -2334,13 +2334,13 @@
       "antenna": "alfa",
       "test": "rock_-1.2_degrees",
       "result": "blocked",
-      "interference_mm3": 118.24709810762198
+      "interference_mm3": 170.60416726282696
     },
     {
       "antenna": "alfa",
       "test": "rock_1.2_degrees",
       "result": "blocked",
-      "interference_mm3": 59.37602987684605
+      "interference_mm3": 47.252892208652675
     },
     {
       "antenna": "stock",
@@ -2351,13 +2351,13 @@
       "antenna": "stock",
       "test": "rock_-1.2_degrees",
       "result": "blocked",
-      "interference_mm3": 118.24709810762198
+      "interference_mm3": 170.60416726282696
     },
     {
       "antenna": "stock",
       "test": "rock_1.2_degrees",
       "result": "blocked",
-      "interference_mm3": 39.70943359032973
+      "interference_mm3": 27.572439145525042
     }
   ]
 }

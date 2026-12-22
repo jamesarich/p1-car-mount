@@ -2,7 +2,7 @@
 
 ![N-type frame built and sitting on a truck roof](images/photo-side.jpg)
 
-A one-piece magnetic car-roof mount for the Seeed SenseCAP Solar Node P1 / P1-Pro. The node bolts to a center hub through its two 1/4-20 back inserts, tilted 4° nose down. Two hooks at the front and a lip on the pylon reach over the edges of the panel frame. Six stud magnets hold the frame to the roof. A swept pylon behind the node carries the antenna on its bulkhead connector: an N-type bulkhead for an external antenna, or the node's stock RP-SMA rod. Version 1.1; the photos show 1.0, which had no hooks, lip or crossbar.
+A one-piece magnetic car-roof mount for the Seeed SenseCAP Solar Node P1 / P1-Pro. The node bolts to a center hub through its two 1/4-20 back inserts, tilted 4° nose down. The front air dam rises into a lip over the panel frame, a second lip on the pylon holds the rear edge, and four foam-topped rests support the node's box. Six stud magnets hold the frame to the roof. A swept pylon behind the node carries the antenna on its bulkhead connector: an N-type bulkhead for an external antenna, or the node's stock RP-SMA rod. Version 1.1; the photos show 1.0, which had no lips, rests or crossbar.
 
 > **Warning: this holds a roof-mounted load with magnets, and road testing is one 1.0 frame on one truck for a month or two.** On that frame the node rocked on its two screws and the washers started to break through the plastic. Version 1.1 changes those areas and has not been printed yet. Do not keep driving on a cracked 1.0 frame. Use it on a steel roof only; aluminum and composite roofs will not hold, so test a bare magnet first. The 30 lb magnet rating is straight-pull on thick flat steel, and sliding grip through paint and rubber is much lower. A curved roof may keep some feet from seating. Keep the roof and feet clean, since grit scratches paint. No car washes, and no highway speeds until you have tested it at low speed on your own car. A tether to a roof rail or door is a sensible backstop. Check the magnets before every drive. Keep magnets away from pacemakers, and mind your fingers. You build and use it at your own risk, and roof loads may be regulated where you live.
 
@@ -40,7 +40,7 @@ Renders of the N-type and stock frames:
 - Material: ASA, light color.
 - 0.2 mm layers, 6 walls, 40% infill, 4 mm brim. Set 100% infill on the hub with a modifier block (44 × 80 mm around the two screw slots), so the 5.2 mm screw seats print solid.
 - Orientation: feet down, as exported. Center on the bed.
-- Supports: under the front hooks' lips, the pylon lip, the pylon crown and hardware chamber, and the two node-screw ceilings. The flat feet need none.
+- Supports: under the cowl lip, the pylon lip, the pylon crown and hardware chamber, and the two node-screw ceilings. The flat feet need none.
 
 The 1.0 N-type frame was printed in ASA and fit. No 1.1 frame has been printed, and no stock frame of either version. Treat these as starting settings and tune with the coupons.
 
@@ -53,12 +53,12 @@ The 1.0 N-type frame was printed in ASA and fit. No 1.1 frame has been printed, 
 | 6 | 1/4-20 nylon-insert lock nut, 7/16" across flats | Pressed into the feet, nylon up |
 | 2 | 1/4-20 × 3/8" button head cap screw | Into the node's back inserts. A 1/4" screw is too short for the 1.1 screw seats, and a tall socket head can stand below the frame at the front |
 | 3-4 | 1/4" flat washer, up to 19 mm (3/4") outside diameter | Under the screw heads so the screws tighten before they bottom in the inserts: the 1.0 frame needed about two at the front and one at the rear, and 1.1 keeps the same reach. Wider washers spread the load better |
-| 1 | Closed-cell foam or EPDM strip, 2 mm thick, adhesive backed, about 110 × 8 mm | Under the two hooks and the pylon lip, to take up the 1.5 mm gap above the panel frame |
+| 1 | Closed-cell foam or EPDM, 2 mm thick, adhesive backed | One 100 × 8 mm strip under the cowl lip, one 30 × 8 mm strip under the pylon lip, and four 28 × 16 mm pads on the rests. Each fills a 1.5 mm gap |
 | 1 | Seeed 100007236 RP-SMA male to N-female bulkhead cable, 300 mm, RG316 ([Seeed](https://www.seeedstudio.com/RF-Cable-RP-SMA-Male-to-N-Type-SMA-Female-300mm.html)) | N-type frame only |
 | 1 | ALFA AOA-915-5ACM 5 dBi N-male antenna ([Rokland](https://store.rokland.com/products/alfa-aoa-915-5acm-5-dbi-omni-outdoor-915mhz-802-11ah-mini-antenna-for-lora-halow-application)) | N-type frame only |
 | 1 | The node's 300 mm RP-SMA bulkhead pigtail and stock rod antenna | Stock frame only; ships with the node |
 | | Blue (medium-strength) threadlocker | Node screws |
-| ~475 cm³ | ASA filament | Solid-model volume of one frame; slicer usage is lower at 40% infill |
+| ~500 cm³ | ASA filament | Solid-model volume of one frame; slicer usage is lower at 40% infill |
 
 N-type hardware dimensions are modeled from datasheets and are still provisional; the stock pigtail is measured from a scaled photo. Confirm the nut corners, washers, thread length, socket and magnet studs with the coupons.
 
@@ -66,7 +66,7 @@ N-type hardware dimensions are modeled from datasheets and are still provisional
 
 1. Press the lock nuts into the feet, nylon up, and thread on the magnets.
 2. Fit the bulkhead connector. N-type: the connector drops in from above and its nut and washer go on from the rear chamber. Stock: the jack pushes up from inside the rear recess with both washers on its body and the nut goes on top. Full steps are in `docs/print-notes.md`.
-3. Stick the foam strip under the hooks and the pylon lip. Tip the node nose down, push its front edge all the way under the hooks, lower the rear edge past the pylon lip, then slide the node back about 4.5 mm until the screw inserts line up with the slots.
+3. Stick the foam under both lips and on the four rests. Nothing snaps or needs force: tip the node nose down, push its front edge all the way under the cowl lip, lower the rear edge past the pylon lip, then slide the node back about 4.5 mm until the screw inserts line up with the slots.
 4. Bolt the node to the hub with threadlocker, with washers under the screw heads. Add washers until each screw clamps the node before it bottoms in its insert.
 5. Remove the mount by lifting one rear corner at the grip under the boss, never by the node.
 

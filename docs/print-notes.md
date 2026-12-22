@@ -8,9 +8,10 @@ One printed frame with direct bulkhead antenna mounting and no fasteners for the
 - Both pylons share one rear recess: a short 10 mm cable exit, a long gentle taper above a curved bowl, and a rounded crown, rounded in plan at its forward end to follow the outside wall. The N-type chamber is 26 mm wide with its bowl near the bed; the stock chamber is 14 mm wide with its bowl floor at Z=22 mm. The build rejects any sampled radial wall under 4 mm (104 front/side samples per N-type frame and coupon, 65 on the stock frame). These are sampled thicknesses, not a strength rating.
 - The stock RP-SMA jack mounts from below: its hex body, flat washer and toothed lock washer sit in a Ø11.4 mm round pocket under the 2.5 mm D-flat roof, which keys it against turning, and the nut tightens on top.
 - The lower rear face retreats to clear the modeled cable bend.
-- Two 36 mm wide hooks rise from the front rail and a lip grows from the pylon. Both reach 4 mm over the panel frame with 1.5 mm above it for a foam strip. With no foam, the node meets a lip after about 1° of rocking.
-- The hooks leave 4.8 mm in front of the seated node, so it can slide forward to pass the pylon lip. Slot travel is 3 mm each way, less than the lip's reach, so a node with loose screws still cannot leave the lip.
-- A crossbar joins the middle feet through the hub. In a linear 2 mm voxel model of the solid N-type frame, held at the six magnet faces with a torque on the hub, it cuts twist about the left-right axis by 28% and about the front-rear axis by 84%. The model ignores infill, layer adhesion and magnet grip.
+- The front air dam curves up into a 112 mm wide cowl, and a lip grows from the pylon. Both lips reach 4 mm over the panel frame with 1.5 mm above it for foam. With no foam, the node meets a lip after about 1° of rocking. Two slots at the foot of the cowl's wall let water out.
+- The cowl leaves 4.8 mm in front of the seated node, so it can slide forward to pass the pylon lip. Slot travel is 3 mm each way, less than the lip's reach, so a node with loose screws still cannot leave the lip.
+- Four rests on the crossbar and spine sit 1.5 mm under the node's box, for 2 mm foam. They widen its support from the 44 × 70 mm hub pad to 100 × 136 mm. The underside of the box has not been measured; trim a pad that lands on a label or a raised feature.
+- A crossbar joins the middle feet through the hub. In a linear 2 mm voxel model of the solid N-type frame, held at the six magnet faces with a torque on the hub, the 1.1 frame twists 31% less than 1.0 about the left-right axis and 84% less about the front-rear axis. The model ignores infill, layer adhesion and magnet grip.
 - The underside node-screw pockets follow the full ±3 mm shank-slot travel. Their 21.5 × 27.5 mm capsule entrances bevel down to 19.5 × 25.5 mm at the flat bearing shoulder; the bearing web is 5.175 mm, so a 3/8" screw reaches as far into the node as a 1/4" screw did through the 2 mm web of 1.0.
 - The rear grips are curved finger scoops under level rear bosses, each boss a single rounded solid with no underside shelf.
 - N-type nut capture is slotless: a Ø21.1 mm washer passage with six hex corner stops. Rotation checks include hypothetical nut corner diameters of 21.5 and 21.3 mm at lateral offsets −0.3/0/+0.3 mm. Those are sensitivity tests, not measured hardware specifications.
@@ -28,7 +29,7 @@ One printed frame with direct bulkhead antenna mounting and no fasteners for the
 | `p1-coupon-rear-right-foot.stl` | Right rear foot and grip |
 | `p1-coupon-rear-left-foot.stl` | Left rear foot and grip |
 
-Coupons are test pieces, not assembly parts; the pylon coupon is N-type only. The N-type frame is 200 × 253.6 × 70.9 mm and the stock frame is 200 × 242.6 × 70.9 mm. Center it on the bed: the N-type hooks end about 1 mm from the edge of the 256 mm bed. They lean out above the first layer, which keeps room for the 4 mm brim.
+Coupons are test pieces, not assembly parts; the pylon coupon is N-type only. The N-type frame is 200 × 253.6 × 70.9 mm and the stock frame is 200 × 242.6 × 70.9 mm. Center it on the bed: the N-type cowl ends about 1 mm from the edge of the 256 mm bed. It leans out above the first layer, which keeps room for the 4 mm brim.
 
 ## Printing and supports
 
@@ -37,7 +38,7 @@ Print feet down in the exported orientation. Start with ASA at 0.2 mm layers, si
 The complete frame needs selective support or bridging:
 
 - Beneath the flat washer-bearing ledge and small nut-pocket shoulders (N-type) or the body-pocket ceiling (stock). Keep supports removable through the rear opening and avoid damaging the corner stops during cleanup.
-- The undersides of the two front hooks and the pylon lip.
+- The undersides of the cowl lip and the pylon lip.
 - The two node-screw bearing ceilings. Their enlarged access pockets accommodate tool travel but still have flat bearing shoulders.
 - The rounded pylon crown, where the slicer shows shallow overhangs. Remove these supports through the upper opening; the 10 mm lower cable exit is not the removal route.
 - The magnet foot bearing faces are flat and their vertical stud holes have first-layer lead-ins, so the feet need no support.
@@ -54,11 +55,11 @@ Start the nut on the thread with its corners aligned to the pocket, turning the 
 
 The underside access slots accept the modeled Ø15 mm tool envelope at all three tested positions. Confirm the actual socket diameter and supplied screw head. Use 3/8" button head screws. A bare screw bottoms in the node's inserts before it clamps: the 1.0 frame, with the same screw reach, needed about two flat washers under the front screw head and one under the rear. Add washers until each screw tightens on the node without bottoming.
 
-Node, either frame: stick 2 mm foam under the hooks and the pylon lip. Tip the node nose down, push the front edge fully under the hooks, lower the rear past the pylon lip and slide the node back about 4.5 mm onto the screw slots.
+Node, either frame: stick 2 mm foam under both lips and on the four rests. Nothing snaps or needs force. Tip the node nose down, push the front edge fully under the cowl lip, lower the rear past the pylon lip and slide the node back about 4.5 mm onto the screw slots.
 
 ## Dimensions and limits
 
-The hooks and lip are set from the datasheet case size, 191.2 × 201.2 × 42.1 mm. The rear photo shows a slightly raised band in the middle of the rear panel edge; its height has not been measured, so trim the foam there if the lip is tight.
+The lips are set from the datasheet case size, 191.2 × 201.2 × 42.1 mm. The rear photo shows a slightly raised band in the middle of the rear panel edge; its height has not been measured, so trim the foam there if the lip is tight.
 
 The bulkhead envelope is provisional: shank Ø15.875 mm, 15 mm panel-thread length, flange Ø24 mm, nut 19.1 mm across flats × 2.82 mm thick, and washer Ø20.5 × 1.1 mm. The straight antenna bore is Ø16.475 mm with a 0.4 mm entrance chamfer. The washer passage has 0.3 mm radial allowance. Confirm nut corners as well as flats: small or heavily rounded corners can defeat capture even if the nut fits.
 
