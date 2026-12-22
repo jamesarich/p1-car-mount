@@ -144,11 +144,12 @@ def main():
             start(temp / name, antenna, part)
         # Intersections must render empty. OpenSCAD may exit nonzero on an empty mesh.
         checks = []
+        half_slot = load('alfa', source)[0]['screw_slot'] / 2
         for antenna in ('alfa', 'stock'):
             override = () if antenna == 'alfa' else ('-D', 'antenna="stock"')
             checks.append(('cable_check', override))
             checks.append(('bulkhead_check', override))
-            for shift in (-3, 0, 3):
+            for shift in (-half_slot, 0, half_slot):
                 checks.append(('check', (*override, '-D', f'check_dy={shift}', '-D', 'check_dz=0')))
                 checks.append(('antenna_node_check', (*override, '-D', f'check_dy={shift}', '-D', 'check_dz=0')))
         # The source's audit_checks part unions the eight interference checks of

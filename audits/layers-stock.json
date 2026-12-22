@@ -1,55 +1,55 @@
 {
   "file": "p1-roof-mount-stock.stl",
-  "sha256": "3ee304c169902d3448ea60a2ac99d4037d1dfc1847590a6388e06081d0897281",
+  "sha256": "d3f5e85ffe4a3aa1c31166536e5f0721d5ab1932962edf3a32912f901438fb6b",
   "step_mm": 0.2,
   "section_count": 355,
   "floating_islands": [],
-  "integrated_section_volume_mm3": 480584.6538872996,
-  "mesh_volume_mm3": 480456.2315372406,
-  "volume_relative_error": 0.00026729250580865497,
+  "integrated_section_volume_mm3": 499891.93458151945,
+  "mesh_volume_mm3": 499818.54396438407,
+  "volume_relative_error": 0.00014683452229138973,
   "peak_layer_growth_by_region": {
     "front_dam": {
       "z": 52.1,
-      "area_mm2": 1525.6453293188,
+      "area_mm2": 1543.686271859349,
       "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 274.7008249721995,
-      "front_dam_growth_mm2": 274.7008249721995,
+      "beyond_45_degree_layer_growth_mm2": 273.5069597719718,
+      "front_dam_growth_mm2": 273.5069597719719,
       "pylon_and_root_growth_mm2": 0.0
     },
     "pylon_and_root": {
       "z": 66.1,
-      "area_mm2": 687.4076326873494,
+      "area_mm2": 705.7319854662508,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 128.0640695370901,
+      "beyond_45_degree_layer_growth_mm2": 124.81570071776609,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 128.06406953709006
+      "pylon_and_root_growth_mm2": 124.81570071776612
     }
   },
   "sections": [
     {
       "z": 0.1,
-      "area_mm2": 25373.20280853061,
+      "area_mm2": 26388.614889645858,
       "components": 1
     },
     {
       "z": 0.3,
-      "area_mm2": 25850.652102911732,
+      "area_mm2": 26884.126970067813,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 154.7206125168703,
-      "front_dam_growth_mm2": 154.06619949731186,
-      "pylon_and_root_growth_mm2": 0.650262026236178
+      "beyond_45_degree_layer_growth_mm2": 161.67677257558714,
+      "front_dam_growth_mm2": 161.06058012510402,
+      "pylon_and_root_growth_mm2": 0.61203374315201
     },
     {
       "z": 0.5,
-      "area_mm2": 26156.417299526616,
+      "area_mm2": 27200.753021231176,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.6601271699979536,
-      "front_dam_growth_mm2": 9.158350321589193e-06,
-      "pylon_and_root_growth_mm2": 0.6558649837843648
+      "beyond_45_degree_layer_growth_mm2": 0.6216349738322338,
+      "front_dam_growth_mm2": 8.438507424330965e-06,
+      "pylon_and_root_growth_mm2": 0.6173651801380196
     },
     {
       "z": 0.7,
-      "area_mm2": 26309.740650072446,
+      "area_mm2": 27359.91532672261,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -57,7 +57,7 @@
     },
     {
       "z": 0.9,
-      "area_mm2": 26324.64488890345,
+      "area_mm2": 27377.4013873422,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -65,7 +65,7 @@
     },
     {
       "z": 1.1,
-      "area_mm2": 26338.997163743396,
+      "area_mm2": 27394.524056161255,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -73,7 +73,7 @@
     },
     {
       "z": 1.3,
-      "area_mm2": 26353.125868174036,
+      "area_mm2": 27411.534820695262,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -81,7 +81,7 @@
     },
     {
       "z": 1.5,
-      "area_mm2": 26367.180921574785,
+      "area_mm2": 27428.443663334834,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -89,7 +89,7 @@
     },
     {
       "z": 1.7,
-      "area_mm2": 26381.239223545606,
+      "area_mm2": 27444.729143482215,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -97,7 +97,7 @@
     },
     {
       "z": 1.9,
-      "area_mm2": 26394.012053947918,
+      "area_mm2": 27460.087185166656,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -105,7 +105,7 @@
     },
     {
       "z": 2.1,
-      "area_mm2": 26406.86408866925,
+      "area_mm2": 27475.35264724729,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -113,7 +113,7 @@
     },
     {
       "z": 2.3,
-      "area_mm2": 26420.049902371506,
+      "area_mm2": 27490.567153773034,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -121,7 +121,7 @@
     },
     {
       "z": 2.5,
-      "area_mm2": 26433.23828548304,
+      "area_mm2": 27505.687507651157,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -129,7 +129,7 @@
     },
     {
       "z": 2.7,
-      "area_mm2": 26446.388494406892,
+      "area_mm2": 27520.68803064422,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -137,7 +137,7 @@
     },
     {
       "z": 2.9,
-      "area_mm2": 26459.501278409567,
+      "area_mm2": 27535.589012067016,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -145,7 +145,7 @@
     },
     {
       "z": 3.1,
-      "area_mm2": 25979.029900365545,
+      "area_mm2": 27055.737880817396,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -153,7 +153,7 @@
     },
     {
       "z": 3.3,
-      "area_mm2": 25990.85985701475,
+      "area_mm2": 27069.107615629215,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -161,7 +161,7 @@
     },
     {
       "z": 3.5,
-      "area_mm2": 26002.40016978749,
+      "area_mm2": 27082.363818661273,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -169,7 +169,7 @@
     },
     {
       "z": 3.7,
-      "area_mm2": 26013.877898638555,
+      "area_mm2": 27095.503202230877,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -177,7 +177,7 @@
     },
     {
       "z": 3.9,
-      "area_mm2": 26025.274440919107,
+      "area_mm2": 27108.505828687754,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -185,7 +185,7 @@
     },
     {
       "z": 4.1,
-      "area_mm2": 26036.631772082932,
+      "area_mm2": 27121.376217517696,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -193,7 +193,7 @@
     },
     {
       "z": 4.3,
-      "area_mm2": 26047.93560230374,
+      "area_mm2": 27133.881662693602,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -201,7 +201,7 @@
     },
     {
       "z": 4.5,
-      "area_mm2": 26059.15871490508,
+      "area_mm2": 27145.160098743112,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -209,7 +209,7 @@
     },
     {
       "z": 4.7,
-      "area_mm2": 26067.63055849921,
+      "area_mm2": 27154.72608385992,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -217,7 +217,7 @@
     },
     {
       "z": 4.9,
-      "area_mm2": 26075.32855480991,
+      "area_mm2": 27163.707855804794,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -225,7 +225,7 @@
     },
     {
       "z": 5.1,
-      "area_mm2": 26080.61057564764,
+      "area_mm2": 27169.951068422437,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -233,7 +233,7 @@
     },
     {
       "z": 5.3,
-      "area_mm2": 26084.393143778507,
+      "area_mm2": 27174.012156729448,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -241,7 +241,7 @@
     },
     {
       "z": 5.5,
-      "area_mm2": 26086.07423644699,
+      "area_mm2": 27176.053060394897,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -249,7 +249,7 @@
     },
     {
       "z": 5.7,
-      "area_mm2": 26085.623489007696,
+      "area_mm2": 27175.226415482717,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -257,7 +257,7 @@
     },
     {
       "z": 5.9,
-      "area_mm2": 26082.984888859522,
+      "area_mm2": 27171.681746855807,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -265,7 +265,7 @@
     },
     {
       "z": 6.1,
-      "area_mm2": 26076.586889280195,
+      "area_mm2": 27165.477420685653,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -273,7 +273,7 @@
     },
     {
       "z": 6.3,
-      "area_mm2": 26068.70063626184,
+      "area_mm2": 27157.82798779095,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -281,7 +281,7 @@
     },
     {
       "z": 6.5,
-      "area_mm2": 26059.60830796083,
+      "area_mm2": 27149.295348950687,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -289,7 +289,7 @@
     },
     {
       "z": 6.7,
-      "area_mm2": 26048.922157483743,
+      "area_mm2": 27139.332650918608,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -297,7 +297,7 @@
     },
     {
       "z": 6.9,
-      "area_mm2": 26035.640020288352,
+      "area_mm2": 27126.850144687916,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -305,95 +305,95 @@
     },
     {
       "z": 7.1,
-      "area_mm2": 26019.737954844593,
+      "area_mm2": 27110.50493741373,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.00038138963205370255,
+      "beyond_45_degree_layer_growth_mm2": 0.00033247498875281674,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 7.3,
-      "area_mm2": 26008.423449279173,
+      "area_mm2": 27094.771386353237,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 7.159789098787445,
+      "beyond_45_degree_layer_growth_mm2": 3.236322584618149,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 7.5,
-      "area_mm2": 26019.683025211772,
+      "area_mm2": 27103.478133036686,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 34.79306144315788,
+      "beyond_45_degree_layer_growth_mm2": 31.554779155511092,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 7.7,
-      "area_mm2": 26036.935472673904,
+      "area_mm2": 27122.269261555826,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 44.53428282109027,
+      "beyond_45_degree_layer_growth_mm2": 44.67306836553364,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 7.9,
-      "area_mm2": 26036.78324999373,
+      "area_mm2": 27125.170324608596,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 34.578847458728696,
+      "beyond_45_degree_layer_growth_mm2": 35.6756253360908,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 8.1,
-      "area_mm2": 26029.602136063208,
+      "area_mm2": 27119.943957974214,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 33.50771808130948,
+      "beyond_45_degree_layer_growth_mm2": 33.54831384306024,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 8.3,
-      "area_mm2": 26014.926552688587,
+      "area_mm2": 27106.258965897672,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 33.876927435435334,
+      "beyond_45_degree_layer_growth_mm2": 33.87597719157713,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 8.5,
-      "area_mm2": 25989.170507903083,
+      "area_mm2": 27082.119547276558,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 35.334330995218345,
+      "beyond_45_degree_layer_growth_mm2": 36.58775142938285,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 8.7,
-      "area_mm2": 25895.20521599505,
+      "area_mm2": 26988.869993358185,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 45.34027416602731,
+      "beyond_45_degree_layer_growth_mm2": 45.19670517586627,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 8.9,
-      "area_mm2": 25472.85141662853,
+      "area_mm2": 26564.39694663149,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 34.78324359973421,
+      "beyond_45_degree_layer_growth_mm2": 31.45998476389976,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 9.1,
-      "area_mm2": 24958.04920063493,
+      "area_mm2": 26047.154220647877,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 5.742548394098707,
+      "beyond_45_degree_layer_growth_mm2": 1.8867945616989106,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 9.3,
-      "area_mm2": 24453.20177121032,
+      "area_mm2": 25541.710834179685,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -401,7 +401,7 @@
     },
     {
       "z": 9.5,
-      "area_mm2": 24165.3161653358,
+      "area_mm2": 25224.506666138233,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -409,95 +409,95 @@
     },
     {
       "z": 9.7,
-      "area_mm2": 23874.816468757464,
+      "area_mm2": 24902.688856578676,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 1.0013915871873364e-05,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 9.9,
-      "area_mm2": 23580.26199280451,
+      "area_mm2": 24576.952223338736,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.000517919711783753,
+      "beyond_45_degree_layer_growth_mm2": 0.0005176686719551657,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 10.1,
-      "area_mm2": 23281.30285761675,
+      "area_mm2": 24242.30037128955,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 19.023402611691356,
+      "beyond_45_degree_layer_growth_mm2": 13.39963246628298,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 10.3,
-      "area_mm2": 22940.40284020152,
+      "area_mm2": 23865.467002350335,
       "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 40.45469035147654,
+      "beyond_45_degree_layer_growth_mm2": 38.20984028936117,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 10.5,
-      "area_mm2": 22625.39440948261,
+      "area_mm2": 23493.587936487645,
       "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 41.184822784047114,
+      "beyond_45_degree_layer_growth_mm2": 43.06002547218137,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 10.7,
-      "area_mm2": 22317.16439620972,
+      "area_mm2": 23152.854436922695,
       "components": 4,
-      "beyond_45_degree_layer_growth_mm2": 33.58601688493928,
+      "beyond_45_degree_layer_growth_mm2": 33.90094652385157,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 10.9,
-      "area_mm2": 22044.63090540417,
+      "area_mm2": 22882.881480967368,
       "components": 4,
-      "beyond_45_degree_layer_growth_mm2": 33.616063161919044,
+      "beyond_45_degree_layer_growth_mm2": 33.6905372875553,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 11.1,
-      "area_mm2": 21781.696472624477,
+      "area_mm2": 22621.531619753034,
       "components": 4,
-      "beyond_45_degree_layer_growth_mm2": 33.92738278550555,
+      "beyond_45_degree_layer_growth_mm2": 34.07542024935435,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 11.3,
-      "area_mm2": 21547.2838102097,
+      "area_mm2": 22390.892370458747,
       "components": 14,
-      "beyond_45_degree_layer_growth_mm2": 39.669731461689594,
+      "beyond_45_degree_layer_growth_mm2": 41.954390606205465,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 11.5,
-      "area_mm2": 21430.08161215833,
+      "area_mm2": 22273.607910000188,
       "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 42.93627428554664,
+      "beyond_45_degree_layer_growth_mm2": 40.976460853822246,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 11.7,
-      "area_mm2": 21306.8969969212,
+      "area_mm2": 22146.3642026022,
       "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 25.974776426565942,
+      "beyond_45_degree_layer_growth_mm2": 19.560765887752275,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 11.9,
-      "area_mm2": 21146.601106351758,
+      "area_mm2": 21989.96260061949,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -505,7 +505,7 @@
     },
     {
       "z": 12.1,
-      "area_mm2": 20982.94561281894,
+      "area_mm2": 21830.67835418982,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -513,7 +513,7 @@
     },
     {
       "z": 12.3,
-      "area_mm2": 20811.440771514488,
+      "area_mm2": 21663.53400119354,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -521,7 +521,7 @@
     },
     {
       "z": 12.5,
-      "area_mm2": 20631.007237974485,
+      "area_mm2": 21487.083947134266,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -529,7 +529,7 @@
     },
     {
       "z": 12.7,
-      "area_mm2": 20393.367294193376,
+      "area_mm2": 21171.606120336375,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -537,7 +537,7 @@
     },
     {
       "z": 12.9,
-      "area_mm2": 20136.13026988417,
+      "area_mm2": 20796.764621353384,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -545,7 +545,7 @@
     },
     {
       "z": 13.1,
-      "area_mm2": 19807.072019506377,
+      "area_mm2": 20410.15030389269,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -553,7 +553,7 @@
     },
     {
       "z": 13.3,
-      "area_mm2": 19360.744696449165,
+      "area_mm2": 19944.2936298684,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -561,7 +561,7 @@
     },
     {
       "z": 13.5,
-      "area_mm2": 18798.37264534199,
+      "area_mm2": 19388.085654157305,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -569,7 +569,7 @@
     },
     {
       "z": 13.7,
-      "area_mm2": 18201.214467501544,
+      "area_mm2": 18794.32436581226,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -577,7 +577,7 @@
     },
     {
       "z": 13.9,
-      "area_mm2": 17599.544796652848,
+      "area_mm2": 18204.66415270207,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -585,7 +585,7 @@
     },
     {
       "z": 14.1,
-      "area_mm2": 16690.15282356945,
+      "area_mm2": 17356.422163925017,
       "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -593,7 +593,7 @@
     },
     {
       "z": 14.3,
-      "area_mm2": 16252.033876357104,
+      "area_mm2": 16884.53422819195,
       "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -601,7 +601,7 @@
     },
     {
       "z": 14.5,
-      "area_mm2": 15805.15459990453,
+      "area_mm2": 16404.275768125237,
       "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -609,7 +609,7 @@
     },
     {
       "z": 14.7,
-      "area_mm2": 15309.564044503655,
+      "area_mm2": 15876.484653290032,
       "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -617,7 +617,7 @@
     },
     {
       "z": 14.9,
-      "area_mm2": 14769.225767861102,
+      "area_mm2": 15296.6635128321,
       "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -625,23 +625,23 @@
     },
     {
       "z": 15.1,
-      "area_mm2": 14478.920023231753,
-      "components": 2,
+      "area_mm2": 14885.697902853384,
+      "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 15.3,
-      "area_mm2": 14188.380833751602,
-      "components": 2,
+      "area_mm2": 14492.366158119406,
+      "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 15.5,
-      "area_mm2": 13887.760330883284,
+      "area_mm2": 14184.119128387156,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -649,7 +649,7 @@
     },
     {
       "z": 15.7,
-      "area_mm2": 13569.013420408402,
+      "area_mm2": 13863.680465904803,
       "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -657,7 +657,7 @@
     },
     {
       "z": 15.9,
-      "area_mm2": 13207.49313718066,
+      "area_mm2": 13504.054672832246,
       "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -665,7 +665,7 @@
     },
     {
       "z": 16.1,
-      "area_mm2": 12848.067227348103,
+      "area_mm2": 13148.103325959295,
       "components": 4,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -673,7 +673,7 @@
     },
     {
       "z": 16.3,
-      "area_mm2": 12504.756415526166,
+      "area_mm2": 12806.888996954573,
       "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -681,7 +681,7 @@
     },
     {
       "z": 16.5,
-      "area_mm2": 12145.808179656104,
+      "area_mm2": 12447.879744225314,
       "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -689,7 +689,7 @@
     },
     {
       "z": 16.7,
-      "area_mm2": 11784.696381471062,
+      "area_mm2": 12089.935843972515,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -697,7 +697,7 @@
     },
     {
       "z": 16.9,
-      "area_mm2": 11522.449364138953,
+      "area_mm2": 11831.52789382355,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -705,7 +705,7 @@
     },
     {
       "z": 17.1,
-      "area_mm2": 11248.471618270301,
+      "area_mm2": 11562.297218535357,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -713,7 +713,7 @@
     },
     {
       "z": 17.3,
-      "area_mm2": 10953.94014350406,
+      "area_mm2": 11252.48017923196,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -721,7 +721,7 @@
     },
     {
       "z": 17.5,
-      "area_mm2": 10633.418766632452,
+      "area_mm2": 10874.02705021295,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -729,7 +729,7 @@
     },
     {
       "z": 17.7,
-      "area_mm2": 10256.840029013958,
+      "area_mm2": 10449.566078910058,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -737,7 +737,7 @@
     },
     {
       "z": 17.9,
-      "area_mm2": 9772.948238997498,
+      "area_mm2": 9932.505077344651,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -745,7 +745,7 @@
     },
     {
       "z": 18.1,
-      "area_mm2": 5345.1028938612435,
+      "area_mm2": 5486.248898900793,
       "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -753,7 +753,7 @@
     },
     {
       "z": 18.3,
-      "area_mm2": 5261.1012978583485,
+      "area_mm2": 5367.748428558349,
       "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -761,7 +761,7 @@
     },
     {
       "z": 18.5,
-      "area_mm2": 5177.100327770698,
+      "area_mm2": 5250.046465645448,
       "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -769,7 +769,7 @@
     },
     {
       "z": 18.7,
-      "area_mm2": 5104.409262260402,
+      "area_mm2": 5116.968634078202,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -777,7 +777,7 @@
     },
     {
       "z": 18.9,
-      "area_mm2": 5099.014559769246,
+      "area_mm2": 5112.157675966644,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -785,7 +785,7 @@
     },
     {
       "z": 19.1,
-      "area_mm2": 5093.489055647352,
+      "area_mm2": 5106.6318723806025,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -793,7 +793,7 @@
     },
     {
       "z": 19.3,
-      "area_mm2": 5087.839780888999,
+      "area_mm2": 5100.90902046195,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -801,7 +801,7 @@
     },
     {
       "z": 19.5,
-      "area_mm2": 5082.145400219502,
+      "area_mm2": 5095.142216953854,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -809,7 +809,7 @@
     },
     {
       "z": 19.7,
-      "area_mm2": 5075.687247246248,
+      "area_mm2": 5088.610767936848,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -817,7 +817,7 @@
     },
     {
       "z": 19.9,
-      "area_mm2": 5069.235438242657,
+      "area_mm2": 5082.093689413657,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -825,7 +825,7 @@
     },
     {
       "z": 20.1,
-      "area_mm2": 5062.319793382951,
+      "area_mm2": 5075.1839397758,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -833,7 +833,7 @@
     },
     {
       "z": 20.3,
-      "area_mm2": 5053.777420461746,
+      "area_mm2": 5066.702486219745,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -841,7 +841,7 @@
     },
     {
       "z": 20.5,
-      "area_mm2": 5044.97960826565,
+      "area_mm2": 5057.924154463999,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -849,7 +849,7 @@
     },
     {
       "z": 20.7,
-      "area_mm2": 5035.480151982252,
+      "area_mm2": 5048.443074277502,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -857,7 +857,7 @@
     },
     {
       "z": 20.9,
-      "area_mm2": 5026.023262361653,
+      "area_mm2": 5039.004756636602,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -865,7 +865,7 @@
     },
     {
       "z": 21.1,
-      "area_mm2": 5015.6467237039515,
+      "area_mm2": 5028.69738332605,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -873,7 +873,7 @@
     },
     {
       "z": 21.3,
-      "area_mm2": 5005.33290504915,
+      "area_mm2": 5018.4095651496,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -881,7 +881,7 @@
     },
     {
       "z": 21.5,
-      "area_mm2": 4994.13401648255,
+      "area_mm2": 5007.066358667298,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -889,7 +889,7 @@
     },
     {
       "z": 21.7,
-      "area_mm2": 4982.218891265744,
+      "area_mm2": 4995.100009074645,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -897,7 +897,7 @@
     },
     {
       "z": 21.9,
-      "area_mm2": 4969.439167649446,
+      "area_mm2": 4982.318300862396,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -905,7 +905,7 @@
     },
     {
       "z": 22.1,
-      "area_mm2": 4956.283110097946,
+      "area_mm2": 4969.175245550545,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -913,7 +913,7 @@
     },
     {
       "z": 22.3,
-      "area_mm2": 4942.275769608298,
+      "area_mm2": 4955.1733731715485,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -921,7 +921,7 @@
     },
     {
       "z": 22.5,
-      "area_mm2": 4927.873414028351,
+      "area_mm2": 4940.776358311951,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -929,7 +929,7 @@
     },
     {
       "z": 22.7,
-      "area_mm2": 4912.129240790704,
+      "area_mm2": 4925.037514352254,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -937,7 +937,7 @@
     },
     {
       "z": 22.9,
-      "area_mm2": 4895.9605337761,
+      "area_mm2": 4908.8741638655,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -945,7 +945,7 @@
     },
     {
       "z": 23.1,
-      "area_mm2": 4878.387031035201,
+      "area_mm2": 4891.28716492175,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -953,7 +953,7 @@
     },
     {
       "z": 23.3,
-      "area_mm2": 4859.3360030189515,
+      "area_mm2": 4872.3101154928,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -961,7 +961,7 @@
     },
     {
       "z": 23.5,
-      "area_mm2": 4836.531656197554,
+      "area_mm2": 4850.198877033352,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -969,7 +969,7 @@
     },
     {
       "z": 23.7,
-      "area_mm2": 4809.5092456957,
+      "area_mm2": 4823.5558625105,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -977,7 +977,7 @@
     },
     {
       "z": 23.9,
-      "area_mm2": 4776.084511995547,
+      "area_mm2": 4790.453727188646,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -985,7 +985,7 @@
     },
     {
       "z": 24.1,
-      "area_mm2": 4018.1946938532515,
+      "area_mm2": 4156.370752566349,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -993,7 +993,7 @@
     },
     {
       "z": 24.3,
-      "area_mm2": 3998.693494139849,
+      "area_mm2": 4148.821001403101,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1001,7 +1001,7 @@
     },
     {
       "z": 24.5,
-      "area_mm2": 3979.1377525668017,
+      "area_mm2": 4141.251613705947,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1009,7 +1009,7 @@
     },
     {
       "z": 24.7,
-      "area_mm2": 3959.587819485502,
+      "area_mm2": 4133.654408040648,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1017,7 +1017,7 @@
     },
     {
       "z": 24.9,
-      "area_mm2": 3940.0561772623496,
+      "area_mm2": 4126.096427656502,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1025,7 +1025,7 @@
     },
     {
       "z": 25.1,
-      "area_mm2": 3920.667378497348,
+      "area_mm2": 4118.5533654680485,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1033,7 +1033,7 @@
     },
     {
       "z": 25.3,
-      "area_mm2": 3901.3512738781515,
+      "area_mm2": 4111.16723377015,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1041,7 +1041,7 @@
     },
     {
       "z": 25.5,
-      "area_mm2": 3882.0846631580484,
+      "area_mm2": 4103.821417245148,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1049,7 +1049,7 @@
     },
     {
       "z": 25.7,
-      "area_mm2": 3862.8766327431995,
+      "area_mm2": 4096.569069132449,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1057,7 +1057,7 @@
     },
     {
       "z": 25.9,
-      "area_mm2": 3843.76087368175,
+      "area_mm2": 4089.3740942092986,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1065,7 +1065,7 @@
     },
     {
       "z": 26.1,
-      "area_mm2": 3824.7970683884987,
+      "area_mm2": 4082.2914954652488,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1073,7 +1073,7 @@
     },
     {
       "z": 26.3,
-      "area_mm2": 3806.000140402299,
+      "area_mm2": 4075.343757326499,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1081,7 +1081,7 @@
     },
     {
       "z": 26.5,
-      "area_mm2": 3787.282528674851,
+      "area_mm2": 4068.5230754848003,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1089,7 +1089,7 @@
     },
     {
       "z": 26.7,
-      "area_mm2": 3768.617188130448,
+      "area_mm2": 4061.7833900153496,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1097,7 +1097,7 @@
     },
     {
       "z": 26.9,
-      "area_mm2": 3750.056029580448,
+      "area_mm2": 4055.123336503201,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1105,7 +1105,7 @@
     },
     {
       "z": 27.1,
-      "area_mm2": 3731.660042306651,
+      "area_mm2": 4048.586314129098,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1113,7 +1113,7 @@
     },
     {
       "z": 27.3,
-      "area_mm2": 3713.44639271075,
+      "area_mm2": 4042.18761137565,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1121,7 +1121,7 @@
     },
     {
       "z": 27.5,
-      "area_mm2": 3695.337218934,
+      "area_mm2": 4035.992095193299,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1129,7 +1129,7 @@
     },
     {
       "z": 27.7,
-      "area_mm2": 3677.307201348448,
+      "area_mm2": 4029.8760310929483,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1137,7 +1137,7 @@
     },
     {
       "z": 27.9,
-      "area_mm2": 3659.378587007399,
+      "area_mm2": 4023.8083985508993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1145,7 +1145,7 @@
     },
     {
       "z": 28.1,
-      "area_mm2": 3641.5729568611005,
+      "area_mm2": 4017.8138567090487,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1153,7 +1153,7 @@
     },
     {
       "z": 28.3,
-      "area_mm2": 3623.889570003049,
+      "area_mm2": 4011.931628779249,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1161,7 +1161,7 @@
     },
     {
       "z": 28.5,
-      "area_mm2": 3606.300579848948,
+      "area_mm2": 4006.230123339898,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1169,7 +1169,7 @@
     },
     {
       "z": 28.7,
-      "area_mm2": 3588.7752733283,
+      "area_mm2": 4000.6215134971494,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1177,7 +1177,7 @@
     },
     {
       "z": 28.9,
-      "area_mm2": 3571.3204535366485,
+      "area_mm2": 3995.073550714848,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1185,7 +1185,7 @@
     },
     {
       "z": 29.1,
-      "area_mm2": 3554.0105376766487,
+      "area_mm2": 3989.5703520683487,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1193,7 +1193,7 @@
     },
     {
       "z": 29.3,
-      "area_mm2": 3482.2919812058985,
+      "area_mm2": 3984.13363713425,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1201,7 +1201,7 @@
     },
     {
       "z": 29.5,
-      "area_mm2": 3389.9018755256006,
+      "area_mm2": 3978.8812224142985,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1209,207 +1209,207 @@
     },
     {
       "z": 29.7,
-      "area_mm2": 3071.5077985542,
-      "components": 5,
+      "area_mm2": 3793.847103865349,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 29.9,
-      "area_mm2": 2726.5926988706997,
-      "components": 5,
+      "area_mm2": 3425.1544136396997,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 30.1,
-      "area_mm2": 2383.420910281001,
-      "components": 5,
+      "area_mm2": 3073.784281258199,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 30.3,
-      "area_mm2": 2041.3501300642488,
-      "components": 5,
+      "area_mm2": 2730.58368738195,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 30.5,
-      "area_mm2": 1700.0690965382003,
-      "components": 5,
+      "area_mm2": 2392.531497587249,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 30.7,
-      "area_mm2": 1359.4615627538,
-      "components": 5,
+      "area_mm2": 2058.8556258339004,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 30.9,
-      "area_mm2": 1019.4323325317504,
-      "components": 5,
+      "area_mm2": 1729.2571202118997,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 31.1,
-      "area_mm2": 865.7969360558997,
-      "components": 4,
+      "area_mm2": 1401.2836515037993,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 31.3,
-      "area_mm2": 858.8154059368495,
-      "components": 4,
+      "area_mm2": 1074.8266920782482,
+      "components": 3,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 31.5,
-      "area_mm2": 852.3247497200999,
-      "components": 4,
+      "area_mm2": 1039.6892431278002,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 31.7,
-      "area_mm2": 846.1963378801992,
-      "components": 4,
+      "area_mm2": 1033.6426536756992,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 31.9,
-      "area_mm2": 840.4414905342994,
-      "components": 4,
+      "area_mm2": 1027.6217122078995,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 32.1,
-      "area_mm2": 835.1947182480998,
-      "components": 4,
+      "area_mm2": 1021.6527683996501,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 32.3,
-      "area_mm2": 830.2966003516001,
-      "components": 4,
+      "area_mm2": 1015.7225738258493,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 32.5,
-      "area_mm2": 825.8920982900502,
-      "components": 4,
+      "area_mm2": 1009.8437947584005,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 32.7,
-      "area_mm2": 821.8066861568502,
-      "components": 4,
+      "area_mm2": 1004.1181828074498,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 32.9,
-      "area_mm2": 818.2198804972993,
-      "components": 4,
+      "area_mm2": 998.4241900828983,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 33.1,
-      "area_mm2": 815.1692055635008,
-      "components": 4,
+      "area_mm2": 992.75349949945,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 33.3,
-      "area_mm2": 812.7109327799994,
-      "components": 4,
+      "area_mm2": 987.1016771884492,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 33.5,
-      "area_mm2": 810.9095494392502,
-      "components": 4,
+      "area_mm2": 981.4649280912502,
+      "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 33.7,
-      "area_mm2": 809.9523498687506,
-      "components": 4,
-      "beyond_45_degree_layer_growth_mm2": 0.32502248449883264,
+      "area_mm2": 976.00995312965,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 33.9,
-      "area_mm2": 810.2796787948491,
-      "components": 4,
-      "beyond_45_degree_layer_growth_mm2": 1.3263030137708272,
+      "area_mm2": 970.5820163359988,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 34.1,
-      "area_mm2": 812.9780832828498,
-      "components": 4,
-      "beyond_45_degree_layer_growth_mm2": 3.610451387541246,
+      "area_mm2": 965.1811553735505,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 34.3,
-      "area_mm2": 866.5121104235498,
+      "area_mm2": 959.8071444129997,
       "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 54.34657042669419,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 34.5,
-      "area_mm2": 932.1511416616491,
+      "area_mm2": 954.4701158026488,
       "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 63.7322237653358,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 34.7,
-      "area_mm2": 930.3814695565504,
+      "area_mm2": 949.2606760326499,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1417,7 +1417,7 @@
     },
     {
       "z": 34.9,
-      "area_mm2": 925.1197469518489,
+      "area_mm2": 944.0980832911494,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1425,7 +1425,7 @@
     },
     {
       "z": 35.1,
-      "area_mm2": 919.9564619088485,
+      "area_mm2": 938.9621649493992,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1433,7 +1433,7 @@
     },
     {
       "z": 35.3,
-      "area_mm2": 914.88488164165,
+      "area_mm2": 933.8524575915992,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1441,7 +1441,7 @@
     },
     {
       "z": 35.5,
-      "area_mm2": 909.8337815427491,
+      "area_mm2": 928.763762401999,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1449,7 +1449,7 @@
     },
     {
       "z": 35.7,
-      "area_mm2": 904.7989454217986,
+      "area_mm2": 923.7639062939486,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1457,7 +1457,7 @@
     },
     {
       "z": 35.9,
-      "area_mm2": 899.7763231590997,
+      "area_mm2": 918.8405010376996,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1465,7 +1465,7 @@
     },
     {
       "z": 36.1,
-      "area_mm2": 894.855728533149,
+      "area_mm2": 913.9422220538991,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1473,7 +1473,7 @@
     },
     {
       "z": 36.3,
-      "area_mm2": 890.0193038026998,
+      "area_mm2": 909.0711868163,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1481,7 +1481,7 @@
     },
     {
       "z": 36.5,
-      "area_mm2": 885.2105995461989,
+      "area_mm2": 904.217272941149,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1489,7 +1489,7 @@
     },
     {
       "z": 36.7,
-      "area_mm2": 880.4183402448981,
+      "area_mm2": 899.4305225207486,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1497,7 +1497,7 @@
     },
     {
       "z": 36.9,
-      "area_mm2": 875.6628383572495,
+      "area_mm2": 894.7551310720498,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1505,7 +1505,7 @@
     },
     {
       "z": 37.1,
-      "area_mm2": 870.9943952330991,
+      "area_mm2": 890.109067271899,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1513,7 +1513,7 @@
     },
     {
       "z": 37.3,
-      "area_mm2": 866.4153862424498,
+      "area_mm2": 885.4788081473001,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1521,7 +1521,7 @@
     },
     {
       "z": 37.5,
-      "area_mm2": 861.8979008185493,
+      "area_mm2": 880.8650048993494,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1529,7 +1529,7 @@
     },
     {
       "z": 37.7,
-      "area_mm2": 857.4440706582984,
+      "area_mm2": 876.2719146327486,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1537,7 +1537,7 @@
     },
     {
       "z": 37.9,
-      "area_mm2": 853.059740707,
+      "area_mm2": 871.8219758902502,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1545,7 +1545,7 @@
     },
     {
       "z": 38.1,
-      "area_mm2": 848.8265600915994,
+      "area_mm2": 867.3959214772997,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1553,7 +1553,7 @@
     },
     {
       "z": 38.3,
-      "area_mm2": 844.710578894199,
+      "area_mm2": 863.027123293149,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1561,7 +1561,7 @@
     },
     {
       "z": 38.5,
-      "area_mm2": 840.6381898610496,
+      "area_mm2": 858.7080436232498,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1569,7 +1569,7 @@
     },
     {
       "z": 38.7,
-      "area_mm2": 836.624463652199,
+      "area_mm2": 854.434484926899,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1577,7 +1577,7 @@
     },
     {
       "z": 38.9,
-      "area_mm2": 832.65477049115,
+      "area_mm2": 850.3606568368004,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1585,7 +1585,7 @@
     },
     {
       "z": 39.1,
-      "area_mm2": 828.7777576183,
+      "area_mm2": 846.3732307904993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1593,7 +1593,7 @@
     },
     {
       "z": 39.3,
-      "area_mm2": 824.9914048574988,
+      "area_mm2": 842.4404020854488,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1601,7 +1601,7 @@
     },
     {
       "z": 39.5,
-      "area_mm2": 821.2525365863996,
+      "area_mm2": 838.5294882499497,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1609,7 +1609,7 @@
     },
     {
       "z": 39.7,
-      "area_mm2": 817.5561099195997,
+      "area_mm2": 834.6463498817492,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1617,7 +1617,7 @@
     },
     {
       "z": 39.9,
-      "area_mm2": 813.8822261156505,
+      "area_mm2": 830.8758885983502,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1625,7 +1625,7 @@
     },
     {
       "z": 40.1,
-      "area_mm2": 810.2790623866997,
+      "area_mm2": 827.1873149042997,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1633,7 +1633,7 @@
     },
     {
       "z": 40.3,
-      "area_mm2": 806.7484180133487,
+      "area_mm2": 823.5207013033993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1641,7 +1641,7 @@
     },
     {
       "z": 40.5,
-      "area_mm2": 803.2652047577501,
+      "area_mm2": 819.8829659901002,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1649,7 +1649,7 @@
     },
     {
       "z": 40.7,
-      "area_mm2": 799.8152941497498,
+      "area_mm2": 816.2709834226993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1657,7 +1657,7 @@
     },
     {
       "z": 40.9,
-      "area_mm2": 796.3970941060489,
+      "area_mm2": 812.7201887166991,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1665,7 +1665,7 @@
     },
     {
       "z": 41.1,
-      "area_mm2": 793.0454887124,
+      "area_mm2": 809.2549737545496,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1673,7 +1673,7 @@
     },
     {
       "z": 41.3,
-      "area_mm2": 789.742979771549,
+      "area_mm2": 805.7933235631988,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1681,7 +1681,7 @@
     },
     {
       "z": 41.5,
-      "area_mm2": 786.4143051218005,
+      "area_mm2": 802.3359838865003,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1689,7 +1689,7 @@
     },
     {
       "z": 41.7,
-      "area_mm2": 783.0940704044499,
+      "area_mm2": 798.9046794412,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1697,7 +1697,7 @@
     },
     {
       "z": 41.9,
-      "area_mm2": 779.8035244071492,
+      "area_mm2": 795.511285144549,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1705,7 +1705,7 @@
     },
     {
       "z": 42.1,
-      "area_mm2": 776.5837467333997,
+      "area_mm2": 792.2272479534495,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1713,7 +1713,7 @@
     },
     {
       "z": 42.3,
-      "area_mm2": 773.4269663619493,
+      "area_mm2": 788.8979694687495,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1721,7 +1721,7 @@
     },
     {
       "z": 42.5,
-      "area_mm2": 770.3258852172985,
+      "area_mm2": 785.6129867688987,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1729,7 +1729,7 @@
     },
     {
       "z": 42.7,
-      "area_mm2": 767.2572800313499,
+      "area_mm2": 782.35277847955,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1737,7 +1737,7 @@
     },
     {
       "z": 42.9,
-      "area_mm2": 764.1043313379992,
+      "area_mm2": 779.1249143899989,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1745,7 +1745,7 @@
     },
     {
       "z": 43.1,
-      "area_mm2": 760.981181823999,
+      "area_mm2": 775.9556970241488,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1753,7 +1753,7 @@
     },
     {
       "z": 43.3,
-      "area_mm2": 757.9123061118999,
+      "area_mm2": 772.7888113514994,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1761,7 +1761,7 @@
     },
     {
       "z": 43.5,
-      "area_mm2": 754.8962137387987,
+      "area_mm2": 769.668380953599,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1769,7 +1769,7 @@
     },
     {
       "z": 43.7,
-      "area_mm2": 751.9096851351502,
+      "area_mm2": 766.5680891051999,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1777,7 +1777,7 @@
     },
     {
       "z": 43.9,
-      "area_mm2": 748.9533244026497,
+      "area_mm2": 763.4661040040999,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1785,7 +1785,7 @@
     },
     {
       "z": 44.1,
-      "area_mm2": 746.0685680668987,
+      "area_mm2": 760.404272222399,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1793,7 +1793,7 @@
     },
     {
       "z": 44.3,
-      "area_mm2": 743.1429911537498,
+      "area_mm2": 757.38271100295,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1801,7 +1801,7 @@
     },
     {
       "z": 44.5,
-      "area_mm2": 740.2108124333987,
+      "area_mm2": 754.3988329361994,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1809,7 +1809,7 @@
     },
     {
       "z": 44.7,
-      "area_mm2": 737.3146112709501,
+      "area_mm2": 751.4331474603,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1817,7 +1817,7 @@
     },
     {
       "z": 44.9,
-      "area_mm2": 734.4358683298999,
+      "area_mm2": 748.4066431959993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1825,7 +1825,7 @@
     },
     {
       "z": 45.1,
-      "area_mm2": 731.6025342460489,
+      "area_mm2": 745.4323444788491,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1833,7 +1833,7 @@
     },
     {
       "z": 45.3,
-      "area_mm2": 728.8017926107505,
+      "area_mm2": 742.5198329019003,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1841,7 +1841,7 @@
     },
     {
       "z": 45.5,
-      "area_mm2": 726.0106361099994,
+      "area_mm2": 739.6362531714989,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1849,7 +1849,7 @@
     },
     {
       "z": 45.7,
-      "area_mm2": 723.1347591939987,
+      "area_mm2": 736.7173475603993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1857,7 +1857,7 @@
     },
     {
       "z": 45.9,
-      "area_mm2": 720.1863316057501,
+      "area_mm2": 733.7826508941994,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1865,7 +1865,7 @@
     },
     {
       "z": 46.1,
-      "area_mm2": 717.2731313738991,
+      "area_mm2": 730.8810974685489,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1873,7 +1873,7 @@
     },
     {
       "z": 46.3,
-      "area_mm2": 714.3914516440506,
+      "area_mm2": 728.0498611668002,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1881,7 +1881,7 @@
     },
     {
       "z": 46.5,
-      "area_mm2": 711.5148509395495,
+      "area_mm2": 725.2206792120501,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1889,7 +1889,7 @@
     },
     {
       "z": 46.7,
-      "area_mm2": 708.6412119353491,
+      "area_mm2": 722.3540355932485,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1897,7 +1897,7 @@
     },
     {
       "z": 46.9,
-      "area_mm2": 705.7725656623501,
+      "area_mm2": 719.5018785756502,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1905,7 +1905,7 @@
     },
     {
       "z": 47.1,
-      "area_mm2": 703.1133885943993,
+      "area_mm2": 716.6522769493496,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1913,7 +1913,7 @@
     },
     {
       "z": 47.3,
-      "area_mm2": 703.6630389174004,
+      "area_mm2": 713.8633819632004,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1921,7 +1921,7 @@
     },
     {
       "z": 47.5,
-      "area_mm2": 704.8945018008998,
+      "area_mm2": 710.9935516087999,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1929,7 +1929,7 @@
     },
     {
       "z": 47.7,
-      "area_mm2": 706.2573949626988,
+      "area_mm2": 708.409185187749,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1937,7 +1937,7 @@
     },
     {
       "z": 47.9,
-      "area_mm2": 707.6955255906,
+      "area_mm2": 708.5255550229001,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1945,7 +1945,7 @@
     },
     {
       "z": 48.1,
-      "area_mm2": 709.1738229650996,
+      "area_mm2": 710.2763387417493,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1953,7 +1953,7 @@
     },
     {
       "z": 48.3,
-      "area_mm2": 710.6820204692492,
+      "area_mm2": 712.412561316049,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1961,7 +1961,7 @@
     },
     {
       "z": 48.5,
-      "area_mm2": 712.1268794989498,
+      "area_mm2": 714.5571318196996,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1969,7 +1969,7 @@
     },
     {
       "z": 48.7,
-      "area_mm2": 713.4689178575993,
+      "area_mm2": 716.7364338922998,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1977,7 +1977,7 @@
     },
     {
       "z": 48.9,
-      "area_mm2": 714.8187607971502,
+      "area_mm2": 718.9377825978498,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1985,7 +1985,7 @@
     },
     {
       "z": 49.1,
-      "area_mm2": 716.1734656175499,
+      "area_mm2": 721.1282098654493,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -1993,7 +1993,7 @@
     },
     {
       "z": 49.3,
-      "area_mm2": 717.5290458481497,
+      "area_mm2": 723.2360083936494,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2001,7 +2001,7 @@
     },
     {
       "z": 49.5,
-      "area_mm2": 718.8880535882507,
+      "area_mm2": 725.3477691651001,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2009,7 +2009,7 @@
     },
     {
       "z": 49.7,
-      "area_mm2": 720.2482931988498,
+      "area_mm2": 727.4642666740492,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2017,7 +2017,7 @@
     },
     {
       "z": 49.9,
-      "area_mm2": 721.5612487682494,
+      "area_mm2": 729.587621715349,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2025,7 +2025,7 @@
     },
     {
       "z": 50.1,
-      "area_mm2": 722.8418095878999,
+      "area_mm2": 731.8935655418504,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2033,7 +2033,7 @@
     },
     {
       "z": 50.3,
-      "area_mm2": 724.4805527996994,
+      "area_mm2": 736.0002460270993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2041,7 +2041,7 @@
     },
     {
       "z": 50.5,
-      "area_mm2": 726.447638930149,
+      "area_mm2": 742.9342401680491,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2049,7 +2049,7 @@
     },
     {
       "z": 50.7,
-      "area_mm2": 728.6819103954001,
+      "area_mm2": 752.3599147491504,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2057,7 +2057,7 @@
     },
     {
       "z": 50.9,
-      "area_mm2": 731.2430973319488,
+      "area_mm2": 765.2605475177002,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2065,7 +2065,7 @@
     },
     {
       "z": 51.1,
-      "area_mm2": 733.2536871697002,
+      "area_mm2": 782.9831639869501,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2073,7 +2073,7 @@
     },
     {
       "z": 51.3,
-      "area_mm2": 735.0028874875998,
+      "area_mm2": 806.3405695658993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2081,55 +2081,55 @@
     },
     {
       "z": 51.5,
-      "area_mm2": 736.5270956447484,
+      "area_mm2": 839.5498541296,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 8.914973745477276,
+      "front_dam_growth_mm2": 0.0,
+      "pylon_and_root_growth_mm2": 0.0
+    },
+    {
+      "z": 51.7,
+      "area_mm2": 944.6568191434,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 80.95419505450039,
+      "front_dam_growth_mm2": 0.0,
+      "pylon_and_root_growth_mm2": 0.0
+    },
+    {
+      "z": 51.9,
+      "area_mm2": 1247.5649189543494,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 279.2887007492995,
+      "front_dam_growth_mm2": 54.13334176602414,
+      "pylon_and_root_growth_mm2": 0.0
+    },
+    {
+      "z": 52.1,
+      "area_mm2": 1543.686271859349,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 273.5069597719718,
+      "front_dam_growth_mm2": 273.5069597719719,
+      "pylon_and_root_growth_mm2": 0.0
+    },
+    {
+      "z": 52.3,
+      "area_mm2": 1574.4377579058994,
+      "components": 2,
+      "beyond_45_degree_layer_growth_mm2": 10.157054371816837,
+      "front_dam_growth_mm2": 10.15705437181684,
+      "pylon_and_root_growth_mm2": 0.0
+    },
+    {
+      "z": 52.5,
+      "area_mm2": 1575.1615905504984,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
       "pylon_and_root_growth_mm2": 0.0
     },
     {
-      "z": 51.7,
-      "area_mm2": 930.9428894501502,
-      "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 171.14151765932618,
-      "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
-    },
-    {
-      "z": 51.9,
-      "area_mm2": 1229.1802682212501,
-      "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 275.4067945939954,
-      "front_dam_growth_mm2": 53.46997974000023,
-      "pylon_and_root_growth_mm2": 0.0
-    },
-    {
-      "z": 52.1,
-      "area_mm2": 1525.6453293188,
-      "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 274.7008249721995,
-      "front_dam_growth_mm2": 274.7008249721995,
-      "pylon_and_root_growth_mm2": 0.0
-    },
-    {
-      "z": 52.3,
-      "area_mm2": 1819.6885019775495,
-      "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 273.4660681097498,
-      "front_dam_growth_mm2": 273.4660681097498,
-      "pylon_and_root_growth_mm2": 0.0
-    },
-    {
-      "z": 52.5,
-      "area_mm2": 1895.7979590925988,
-      "components": 2,
-      "beyond_45_degree_layer_growth_mm2": 57.006664299004846,
-      "front_dam_growth_mm2": 57.00666429900485,
-      "pylon_and_root_growth_mm2": 0.0
-    },
-    {
       "z": 52.7,
-      "area_mm2": 1882.9880099487991,
+      "area_mm2": 1574.4286963058498,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2137,7 +2137,7 @@
     },
     {
       "z": 52.9,
-      "area_mm2": 1867.0349410228507,
+      "area_mm2": 1573.0909288859993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2145,7 +2145,7 @@
     },
     {
       "z": 53.1,
-      "area_mm2": 1851.1369743206992,
+      "area_mm2": 1570.8858132018995,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2153,7 +2153,7 @@
     },
     {
       "z": 53.3,
-      "area_mm2": 1835.3093205287512,
+      "area_mm2": 1568.8024309400494,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2161,7 +2161,7 @@
     },
     {
       "z": 53.5,
-      "area_mm2": 1819.6791182281495,
+      "area_mm2": 1563.5473042907013,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2169,7 +2169,7 @@
     },
     {
       "z": 53.7,
-      "area_mm2": 1804.1220340939994,
+      "area_mm2": 1553.5769407312,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2177,7 +2177,7 @@
     },
     {
       "z": 53.9,
-      "area_mm2": 1788.6410137875,
+      "area_mm2": 1543.87844330805,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2185,7 +2185,7 @@
     },
     {
       "z": 54.1,
-      "area_mm2": 1772.2134772526,
+      "area_mm2": 1534.171600784199,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2193,7 +2193,7 @@
     },
     {
       "z": 54.3,
-      "area_mm2": 1746.6635682652504,
+      "area_mm2": 1524.004711631301,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2201,7 +2201,7 @@
     },
     {
       "z": 54.5,
-      "area_mm2": 1721.154317857599,
+      "area_mm2": 1503.8963149125009,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2209,7 +2209,7 @@
     },
     {
       "z": 54.7,
-      "area_mm2": 1695.7487605166998,
+      "area_mm2": 1483.9403800159994,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2217,7 +2217,7 @@
     },
     {
       "z": 54.9,
-      "area_mm2": 1670.5146506505007,
+      "area_mm2": 1464.1548156452495,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2225,7 +2225,7 @@
     },
     {
       "z": 55.1,
-      "area_mm2": 1645.5009397255008,
+      "area_mm2": 1444.5175146665997,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2233,7 +2233,7 @@
     },
     {
       "z": 55.3,
-      "area_mm2": 1620.6478024792507,
+      "area_mm2": 1414.4563143946013,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2241,7 +2241,7 @@
     },
     {
       "z": 55.5,
-      "area_mm2": 1594.9588819221503,
+      "area_mm2": 1379.8527567948508,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2249,7 +2249,7 @@
     },
     {
       "z": 55.7,
-      "area_mm2": 1540.2647195310496,
+      "area_mm2": 1345.7311888904003,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2257,7 +2257,7 @@
     },
     {
       "z": 55.9,
-      "area_mm2": 1486.524928337201,
+      "area_mm2": 1312.0521703302009,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2265,7 +2265,7 @@
     },
     {
       "z": 56.1,
-      "area_mm2": 1433.8649527503494,
+      "area_mm2": 1260.7466874058994,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2273,7 +2273,7 @@
     },
     {
       "z": 56.3,
-      "area_mm2": 1382.2284968906506,
+      "area_mm2": 1173.2482191258507,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2281,7 +2281,7 @@
     },
     {
       "z": 56.5,
-      "area_mm2": 1331.57282043205,
+      "area_mm2": 1088.3978601283993,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2289,7 +2289,7 @@
     },
     {
       "z": 56.7,
-      "area_mm2": 1281.9081159320986,
+      "area_mm2": 1006.0629203072505,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2297,7 +2297,7 @@
     },
     {
       "z": 56.9,
-      "area_mm2": 1233.4404366854003,
+      "area_mm2": 926.2522689111497,
       "components": 2,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2305,7 +2305,7 @@
     },
     {
       "z": 57.1,
-      "area_mm2": 448.04953399450034,
+      "area_mm2": 450.92215091490056,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2313,7 +2313,7 @@
     },
     {
       "z": 57.3,
-      "area_mm2": 451.3617541652,
+      "area_mm2": 454.4836586342996,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2321,7 +2321,7 @@
     },
     {
       "z": 57.5,
-      "area_mm2": 454.73744286665067,
+      "area_mm2": 457.83235720845005,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2329,7 +2329,7 @@
     },
     {
       "z": 57.7,
-      "area_mm2": 458.11887631089905,
+      "area_mm2": 461.02754817334977,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2337,7 +2337,7 @@
     },
     {
       "z": 57.9,
-      "area_mm2": 461.8162860285498,
+      "area_mm2": 464.13932601599987,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2345,7 +2345,7 @@
     },
     {
       "z": 58.1,
-      "area_mm2": 465.50288720194993,
+      "area_mm2": 467.22440409234963,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2353,7 +2353,7 @@
     },
     {
       "z": 58.3,
-      "area_mm2": 469.2990130733498,
+      "area_mm2": 470.21967090819993,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2361,71 +2361,71 @@
     },
     {
       "z": 58.5,
-      "area_mm2": 473.3330443230005,
+      "area_mm2": 473.1830298899997,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.014180636519967385,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.014180636519967385
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 58.7,
-      "area_mm2": 477.29733056609984,
+      "area_mm2": 476.19417527349924,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.08729013522891149,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.08729013522891149
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 58.9,
-      "area_mm2": 481.57311572404984,
+      "area_mm2": 479.14189416084946,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.6463167521048754,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.6463167521048753
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 59.1,
-      "area_mm2": 485.68273439379976,
+      "area_mm2": 482.1566762142499,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.9442179501239532,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.9442179501239532
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 59.3,
-      "area_mm2": 490.4580733725005,
+      "area_mm2": 485.18260555059993,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 1.6914331473116568,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 1.6914331473116568
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 59.5,
-      "area_mm2": 495.81183755489997,
+      "area_mm2": 488.1771086677999,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 2.3227652737445768,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 2.3227652737445768
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 59.7,
-      "area_mm2": 503.29287996989905,
+      "area_mm2": 491.1513031220497,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 4.497193905740707,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 4.497193905740707
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 59.9,
-      "area_mm2": 520.2140743382495,
+      "area_mm2": 494.3041547752998,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 13.982970568134267,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 13.982970568134267
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 60.1,
-      "area_mm2": 520.4712732030505,
+      "area_mm2": 497.4678386020495,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2433,7 +2433,7 @@
     },
     {
       "z": 60.3,
-      "area_mm2": 520.7125688667999,
+      "area_mm2": 500.8120089711999,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2441,7 +2441,7 @@
     },
     {
       "z": 60.5,
-      "area_mm2": 520.9395106593003,
+      "area_mm2": 504.23474188745035,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2449,7 +2449,7 @@
     },
     {
       "z": 60.7,
-      "area_mm2": 521.1549689471501,
+      "area_mm2": 507.6801737620003,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2457,7 +2457,7 @@
     },
     {
       "z": 60.9,
-      "area_mm2": 521.3619902227999,
+      "area_mm2": 511.45910219245013,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2465,7 +2465,7 @@
     },
     {
       "z": 61.1,
-      "area_mm2": 521.5604719254494,
+      "area_mm2": 515.24626592695,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2473,7 +2473,7 @@
     },
     {
       "z": 61.3,
-      "area_mm2": 521.7503392165495,
+      "area_mm2": 519.1631869591503,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2481,71 +2481,71 @@
     },
     {
       "z": 61.5,
-      "area_mm2": 521.9327016018999,
+      "area_mm2": 523.3416649520505,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 0.014179663538580686,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 0.014179663538580686
     },
     {
       "z": 61.7,
-      "area_mm2": 522.1114236583,
+      "area_mm2": 527.4752430623997,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 0.08729487215921745,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 0.08729487215921745
     },
     {
       "z": 61.9,
-      "area_mm2": 522.28777799295,
+      "area_mm2": 531.9427102867999,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 0.6463492863848037,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 0.6463492863848037
     },
     {
       "z": 62.1,
-      "area_mm2": 522.4612417149494,
+      "area_mm2": 536.0960578871006,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 0.9442531848290527,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 0.9442531848290526
     },
     {
       "z": 62.3,
-      "area_mm2": 522.6321386491002,
+      "area_mm2": 540.8905404914,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 1.6914911741519676,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 1.6914911741519676
     },
     {
       "z": 62.5,
-      "area_mm2": 522.8004751237999,
+      "area_mm2": 546.2846499438,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 2.3228352064785103,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 2.3228352064785103
     },
     {
       "z": 62.7,
-      "area_mm2": 522.96624804275,
+      "area_mm2": 553.8249258190002,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 4.49731500410697,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 4.497315004106971
     },
     {
       "z": 62.9,
-      "area_mm2": 523.12980169,
+      "area_mm2": 570.8205504023001,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 13.983258804225715,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 13.983258804225711
     },
     {
       "z": 63.1,
-      "area_mm2": 518.3124779763997,
+      "area_mm2": 571.1667638925002,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2553,7 +2553,7 @@
     },
     {
       "z": 63.3,
-      "area_mm2": 518.5222418111001,
+      "area_mm2": 571.5131716589999,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2561,7 +2561,7 @@
     },
     {
       "z": 63.5,
-      "area_mm2": 518.7291265549507,
+      "area_mm2": 571.8593530581996,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2569,7 +2569,7 @@
     },
     {
       "z": 63.7,
-      "area_mm2": 518.9334353646506,
+      "area_mm2": 572.2058037287502,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2577,7 +2577,7 @@
     },
     {
       "z": 63.9,
-      "area_mm2": 519.1347449994505,
+      "area_mm2": 572.5518092269,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2585,7 +2585,7 @@
     },
     {
       "z": 64.1,
-      "area_mm2": 519.1473362283999,
+      "area_mm2": 572.8971258947006,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2593,7 +2593,7 @@
     },
     {
       "z": 64.3,
-      "area_mm2": 518.82767393485,
+      "area_mm2": 573.2422127546502,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2601,7 +2601,7 @@
     },
     {
       "z": 64.5,
-      "area_mm2": 517.9023911498001,
+      "area_mm2": 573.5875275289005,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2609,7 +2609,7 @@
     },
     {
       "z": 64.7,
-      "area_mm2": 516.3035368279001,
+      "area_mm2": 573.9326295742001,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2617,7 +2617,7 @@
     },
     {
       "z": 64.9,
-      "area_mm2": 514.1608444326002,
+      "area_mm2": 574.2779166848001,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2625,7 +2625,7 @@
     },
     {
       "z": 65.1,
-      "area_mm2": 511.4550017118995,
+      "area_mm2": 574.6224775036502,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2633,7 +2633,7 @@
     },
     {
       "z": 65.3,
-      "area_mm2": 508.16130471509973,
+      "area_mm2": 574.9667589210501,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2641,15 +2641,15 @@
     },
     {
       "z": 65.5,
-      "area_mm2": 571.788353092201,
+      "area_mm2": 575.3112925675999,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 60.637351689304644,
+      "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 60.63735168930465
+      "pylon_and_root_growth_mm2": 0.0
     },
     {
       "z": 65.7,
-      "area_mm2": 567.0297086398998,
+      "area_mm2": 575.6555136934996,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2657,7 +2657,7 @@
     },
     {
       "z": 65.9,
-      "area_mm2": 561.5677468721999,
+      "area_mm2": 575.9999684615502,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2665,15 +2665,15 @@
     },
     {
       "z": 66.1,
-      "area_mm2": 687.4076326873494,
+      "area_mm2": 705.7319854662508,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 128.0640695370901,
+      "beyond_45_degree_layer_growth_mm2": 124.81570071776609,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 128.06406953709006
+      "pylon_and_root_growth_mm2": 124.81570071776612
     },
     {
       "z": 66.3,
-      "area_mm2": 680.0264689160502,
+      "area_mm2": 705.7320636685002,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2681,7 +2681,7 @@
     },
     {
       "z": 66.5,
-      "area_mm2": 671.6894164794501,
+      "area_mm2": 705.7321413448999,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2689,7 +2689,7 @@
     },
     {
       "z": 66.7,
-      "area_mm2": 662.2583155397498,
+      "area_mm2": 705.7321777831002,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2697,7 +2697,7 @@
     },
     {
       "z": 66.9,
-      "area_mm2": 651.5471176198997,
+      "area_mm2": 705.7322540543498,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2705,7 +2705,7 @@
     },
     {
       "z": 67.1,
-      "area_mm2": 639.3003789482004,
+      "area_mm2": 705.3632590165496,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2713,7 +2713,7 @@
     },
     {
       "z": 67.3,
-      "area_mm2": 625.1624192514499,
+      "area_mm2": 704.4074435588999,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2721,7 +2721,7 @@
     },
     {
       "z": 67.5,
-      "area_mm2": 608.1263591541988,
+      "area_mm2": 702.1359854931999,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2729,7 +2729,7 @@
     },
     {
       "z": 67.7,
-      "area_mm2": 586.8414419992009,
+      "area_mm2": 698.9909356647998,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2737,7 +2737,7 @@
     },
     {
       "z": 67.9,
-      "area_mm2": 554.6976448444501,
+      "area_mm2": 694.33082747925,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2745,7 +2745,7 @@
     },
     {
       "z": 68.1,
-      "area_mm2": 328.5085650841501,
+      "area_mm2": 688.7380358546994,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2753,7 +2753,7 @@
     },
     {
       "z": 68.3,
-      "area_mm2": 327.81919764580016,
+      "area_mm2": 682.0046021374001,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2761,15 +2761,15 @@
     },
     {
       "z": 68.5,
-      "area_mm2": 325.97049820915015,
+      "area_mm2": 741.3670336797009,
       "components": 1,
-      "beyond_45_degree_layer_growth_mm2": 0.0,
+      "beyond_45_degree_layer_growth_mm2": 60.637351689304644,
       "front_dam_growth_mm2": 0.0,
-      "pylon_and_root_growth_mm2": 0.0
+      "pylon_and_root_growth_mm2": 60.63735168930465
     },
     {
       "z": 68.7,
-      "area_mm2": 323.8784090833002,
+      "area_mm2": 732.10871245015,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2777,7 +2777,7 @@
     },
     {
       "z": 68.9,
-      "area_mm2": 320.34442979690016,
+      "area_mm2": 721.0151657866497,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2785,7 +2785,7 @@
     },
     {
       "z": 69.1,
-      "area_mm2": 316.6006294684002,
+      "area_mm2": 708.6528090354,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2793,7 +2793,7 @@
     },
     {
       "z": 69.3,
-      "area_mm2": 311.34322376675016,
+      "area_mm2": 694.8107609174502,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2801,7 +2801,7 @@
     },
     {
       "z": 69.5,
-      "area_mm2": 305.63392850020006,
+      "area_mm2": 678.7142858193508,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2809,7 +2809,7 @@
     },
     {
       "z": 69.7,
-      "area_mm2": 298.3973680957502,
+      "area_mm2": 661.2101356572002,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2817,7 +2817,7 @@
     },
     {
       "z": 69.9,
-      "area_mm2": 290.1853654923002,
+      "area_mm2": 640.6324528277497,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2825,7 +2825,7 @@
     },
     {
       "z": 70.1,
-      "area_mm2": 280.33366439580016,
+      "area_mm2": 617.4103325057999,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2833,7 +2833,7 @@
     },
     {
       "z": 70.3,
-      "area_mm2": 268.2345578264002,
+      "area_mm2": 591.2336388726002,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2841,7 +2841,7 @@
     },
     {
       "z": 70.5,
-      "area_mm2": 254.12491180999993,
+      "area_mm2": 558.0505791360504,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2849,7 +2849,7 @@
     },
     {
       "z": 70.7,
-      "area_mm2": 228.07739665100016,
+      "area_mm2": 515.9409953540501,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
@@ -2857,7 +2857,7 @@
     },
     {
       "z": 70.9,
-      "area_mm2": 197.14464046910007,
+      "area_mm2": 440.26217470899985,
       "components": 1,
       "beyond_45_degree_layer_growth_mm2": 0.0,
       "front_dam_growth_mm2": 0.0,
