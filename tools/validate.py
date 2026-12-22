@@ -77,7 +77,11 @@ def surface_metrics(triangles, part, p):
         if not magnitude or n[2]/magnitude > -math.sqrt(.5) or min(a[2], b[2], c[2]) < 1.5:
             continue
         center = [sum(q[j] for q in (a, b, c))/3 for j in range(3)]
-        if part == 'coupon' or center[1] < p['fin_front']:
+        # The panel lip's level underside is a supported face of its own.
+        if part in ('coupon', 'mount') and center[2] > 50 and abs(
+                center[1] - (0 if part == 'coupon' else p['hole_y']) - p['pylon_r'] - 10) < 10:
+            region = 'pylon_lip'
+        elif part == 'coupon' or center[1] < p['fin_front']:
             region = 'pylon'
         elif part in ('rear_foot_coupon', 'rear_left_foot_coupon'):
             region = 'grip'
@@ -125,6 +129,14 @@ def validate(path, part, antenna, p, executable, temp, vertices, mesh_stats):
                          f'translate([0,{screw*p["insert_spacing"]/2+shift},-60]) '
                          f'cylinder(d=15,h={60-p["screw_web"]-.01},$fn=96);')
                 result['screw_tool_access'].append(probe(f'screw_{screw}_shift_{shift}_tool_d15', solid))
+
+        # Between the screw pockets the pad is solid: two walls per section, no slit.
+        for y in (12.4, 13.7, 15.3):
+            for z in (z/10 + .013 for z in range(20, 142, 2)):
+                crossings = [x for x in cross_section(triangles, z, y) if abs(x) < 30]
+                if len(crossings) != 2:
+                    raise ValueError(f'{path.name}: void inside the seat pad at Y={y}, Z={z:.2f}: {crossings}')
+        result['seat_pad_solid_sections'] = 183
 
     def root_sections(y_root, minimums):
         # These planes lie between the pylon and the rear rail.

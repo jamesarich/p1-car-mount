@@ -1,8 +1,8 @@
 {
-  "openscad": "OpenSCAD version 2026.10.11",
-  "version": "1.0",
+  "openscad": "OpenSCAD version 2026.11.25-unstable",
+  "version": "1.1",
   "source_sha256": {
-    "p1-roof-mount.scad": "5c4f4fc54c054bd7118a9c67bf2d6193f6304f13cb0b33fbf7fb1adafc83e467",
+    "p1-roof-mount.scad": "fca04b93ecd4c9744c501b0dc77ba640e87320c5bda38b7ecb93eb722fb70e33",
     "p1-node-model.scad": "bc72f5cf37ecba9f15331bdb6e1bdc2e26b64c3fb83ad066765c54823ae163fe"
   },
   "intersection_checks": [
@@ -238,22 +238,23 @@
     {
       "file": "p1-roof-mount-n-type.stl",
       "angle_degrees": 30,
-      "interference_mm3": 7.1244566822958575,
+      "interference_mm3": 7.124456682300741,
       "result": "blocked"
     },
     {
       "file": "p1-coupon-pylon.stl",
       "angle_degrees": 30,
-      "interference_mm3": 7.124456682305745,
+      "interference_mm3": 7.124456682306213,
       "result": "blocked"
     }
   ],
   "mesh_checks": {
     "p1-roof-mount-n-type.stl": {
       "surface_areas_mm2": {
-        "other_sloping": 512.6366979794242,
-        "pylon_sloping": 172.9962913227616,
-        "pylon_horizontal": 147.51924782437573
+        "other_sloping": 1573.880758688903,
+        "pylon_lip_horizontal": 235.7809883885097,
+        "pylon_horizontal": 147.5192478243758,
+        "pylon_sloping": 172.99629132276078
       },
       "screw_tool_access": [
         {
@@ -281,6 +282,7 @@
           "result": "clear"
         }
       ],
+      "seat_pad_solid_sections": 183,
       "lower_cheek_sections": [
         {
           "z": 16,
@@ -572,7 +574,7 @@
         {
           "z": 36,
           "angle": -60,
-          "radial_width_mm": 6.259796176995536
+          "radial_width_mm": 6.259796176995538
         },
         {
           "z": 36,
@@ -582,7 +584,7 @@
         {
           "z": 36,
           "angle": -30,
-          "radial_width_mm": 8.281009263916797
+          "radial_width_mm": 8.281009263916799
         },
         {
           "z": 36,
@@ -602,7 +604,7 @@
         {
           "z": 36,
           "angle": 30,
-          "radial_width_mm": 8.281009263916797
+          "radial_width_mm": 8.281009263916799
         },
         {
           "z": 36,
@@ -697,52 +699,52 @@
         {
           "z": 48,
           "angle": -75,
-          "radial_width_mm": 4.70395989854236
+          "radial_width_mm": 4.703959898542358
         },
         {
           "z": 48,
           "angle": -60,
-          "radial_width_mm": 5.0326306378669585
+          "radial_width_mm": 5.731653522161206
         },
         {
           "z": 48,
           "angle": -45,
-          "radial_width_mm": 5.412588322864982
+          "radial_width_mm": 6.684487070541456
         },
         {
           "z": 48,
           "angle": -30,
-          "radial_width_mm": 5.7621263390855155
+          "radial_width_mm": 7.243268555152024
         },
         {
           "z": 48,
           "angle": -15,
-          "radial_width_mm": 6.012017527903792
+          "radial_width_mm": 7.215166261737016
         },
         {
           "z": 48,
           "angle": 0,
-          "radial_width_mm": 6.103613631384476
+          "radial_width_mm": 6.815014534271356
         },
         {
           "z": 48,
           "angle": 15,
-          "radial_width_mm": 6.012017527903787
+          "radial_width_mm": 7.215166261737011
         },
         {
           "z": 48,
           "angle": 30,
-          "radial_width_mm": 5.7621263390855155
+          "radial_width_mm": 7.243268555152007
         },
         {
           "z": 48,
           "angle": 45,
-          "radial_width_mm": 5.412588322864984
+          "radial_width_mm": 6.684487070541461
         },
         {
           "z": 48,
           "angle": 60,
-          "radial_width_mm": 5.0326306378669585
+          "radial_width_mm": 5.73165352216121
         },
         {
           "z": 48,
@@ -767,47 +769,47 @@
         {
           "z": 54,
           "angle": -60,
-          "radial_width_mm": 5.791235598006976
+          "radial_width_mm": 7.426257494570505
         },
         {
           "z": 54,
           "angle": -45,
-          "radial_width_mm": 5.0300393851910705
+          "radial_width_mm": 10.373307668488831
         },
         {
           "z": 54,
           "angle": -30,
-          "radial_width_mm": 5.105955183856093
+          "radial_width_mm": 12.782186754798811
         },
         {
           "z": 54,
           "angle": -15,
-          "radial_width_mm": 5.231402798709304
+          "radial_width_mm": 10.635575940313686
         },
         {
           "z": 54,
           "angle": 0,
-          "radial_width_mm": 5.278613631384488
+          "radial_width_mm": 9.874650750057299
         },
         {
           "z": 54,
           "angle": 15,
-          "radial_width_mm": 5.231402798709301
+          "radial_width_mm": 10.635575940313682
         },
         {
           "z": 54,
           "angle": 30,
-          "radial_width_mm": 5.105955183856093
+          "radial_width_mm": 12.782186754798804
         },
         {
           "z": 54,
           "angle": 45,
-          "radial_width_mm": 5.030039385191072
+          "radial_width_mm": 10.373307668488831
         },
         {
           "z": 54,
           "angle": 60,
-          "radial_width_mm": 5.791235598006976
+          "radial_width_mm": 7.4262574945705015
         },
         {
           "z": 54,
@@ -832,47 +834,47 @@
         {
           "z": 60,
           "angle": -60,
-          "radial_width_mm": 6.945480344107095
+          "radial_width_mm": 8.389193289611955
         },
         {
           "z": 60,
           "angle": -45,
-          "radial_width_mm": 6.950135637952966
+          "radial_width_mm": 12.645679849746243
         },
         {
           "z": 60,
           "angle": -30,
-          "radial_width_mm": 6.063857898937162
+          "radial_width_mm": 14.884780439469022
         },
         {
           "z": 60,
           "angle": -15,
-          "radial_width_mm": 6.945337043224104
+          "radial_width_mm": 13.044563236694568
         },
         {
           "z": 60,
           "angle": 0,
-          "radial_width_mm": 6.950000000000003
+          "radial_width_mm": 12.240597990333882
         },
         {
           "z": 60,
           "angle": 15,
-          "radial_width_mm": 6.945337043224104
+          "radial_width_mm": 13.044563236694568
         },
         {
           "z": 60,
           "angle": 30,
-          "radial_width_mm": 6.063857898937162
+          "radial_width_mm": 14.884780439469022
         },
         {
           "z": 60,
           "angle": 45,
-          "radial_width_mm": 6.950135637952966
+          "radial_width_mm": 12.645679849746239
         },
         {
           "z": 60,
           "angle": 60,
-          "radial_width_mm": 6.945480344107095
+          "radial_width_mm": 8.389193289611955
         },
         {
           "z": 60,
@@ -885,7 +887,7 @@
           "radial_width_mm": 6.068448187794221
         }
       ],
-      "lower_channel_width_mm": 9.993332534951481,
+      "lower_channel_width_mm": 9.993332534951485,
       "lower_channel_section": {
         "z": 12,
         "y": -132
@@ -914,39 +916,40 @@
         {
           "test": "corner_d21.5_offset-0.3",
           "result": "blocked",
-          "interference_mm3": 6.63273937375779
+          "interference_mm3": 6.63273937376783
         },
         {
           "test": "corner_d21.5_offset0",
           "result": "blocked",
-          "interference_mm3": 4.700354507270305
+          "interference_mm3": 4.700354507302835
         },
         {
           "test": "corner_d21.5_offset0.3",
           "result": "blocked",
-          "interference_mm3": 6.632739373761204
+          "interference_mm3": 6.632739373750474
         },
         {
           "test": "corner_d21.3_offset-0.3",
           "result": "blocked",
-          "interference_mm3": 5.2861813041850745
+          "interference_mm3": 5.286181304195258
         },
         {
           "test": "corner_d21.3_offset0",
           "result": "blocked",
-          "interference_mm3": 2.680517402939813
+          "interference_mm3": 2.68051740296008
         },
         {
           "test": "corner_d21.3_offset0.3",
           "result": "blocked",
-          "interference_mm3": 5.286181304194983
+          "interference_mm3": 5.286181304192826
         }
       ]
     },
     "p1-coupon-pylon.stl": {
       "surface_areas_mm2": {
-        "pylon_sloping": 172.99629132276158,
-        "pylon_horizontal": 147.51924782437575
+        "pylon_lip_horizontal": 235.7809883885097,
+        "pylon_horizontal": 147.5192478243758,
+        "pylon_sloping": 172.99629132276073
       },
       "lower_cheek_sections": [
         {
@@ -1144,7 +1147,7 @@
         {
           "z": 24,
           "angle": 45,
-          "radial_width_mm": 12.43758246969666
+          "radial_width_mm": 12.437582469696661
         },
         {
           "z": 24,
@@ -1184,7 +1187,7 @@
         {
           "z": 30,
           "angle": -30,
-          "radial_width_mm": 10.217278650414217
+          "radial_width_mm": 10.21727865041422
         },
         {
           "z": 30,
@@ -1199,12 +1202,12 @@
         {
           "z": 30,
           "angle": 15,
-          "radial_width_mm": 11.42179408201112
+          "radial_width_mm": 11.421794082011118
         },
         {
           "z": 30,
           "angle": 30,
-          "radial_width_mm": 10.217278650414217
+          "radial_width_mm": 10.21727865041422
         },
         {
           "z": 30,
@@ -1249,7 +1252,7 @@
         {
           "z": 36,
           "angle": -30,
-          "radial_width_mm": 8.281009263916797
+          "radial_width_mm": 8.281009263916799
         },
         {
           "z": 36,
@@ -1264,12 +1267,12 @@
         {
           "z": 36,
           "angle": 15,
-          "radial_width_mm": 9.095274192516921
+          "radial_width_mm": 9.095274192516923
         },
         {
           "z": 36,
           "angle": 30,
-          "radial_width_mm": 8.281009263916797
+          "radial_width_mm": 8.281009263916799
         },
         {
           "z": 36,
@@ -1329,7 +1332,7 @@
         {
           "z": 42,
           "angle": 15,
-          "radial_width_mm": 7.305606909347311
+          "radial_width_mm": 7.305606909347313
         },
         {
           "z": 42,
@@ -1349,7 +1352,7 @@
         {
           "z": 42,
           "angle": 75,
-          "radial_width_mm": 4.87128409423511
+          "radial_width_mm": 4.871284094235111
         },
         {
           "z": 42,
@@ -1369,47 +1372,47 @@
         {
           "z": 48,
           "angle": -60,
-          "radial_width_mm": 5.0326306378669585
+          "radial_width_mm": 5.731653522161206
         },
         {
           "z": 48,
           "angle": -45,
-          "radial_width_mm": 5.412588322864984
+          "radial_width_mm": 6.684487070541458
         },
         {
           "z": 48,
           "angle": -30,
-          "radial_width_mm": 5.762126339085519
+          "radial_width_mm": 7.243268555152024
         },
         {
           "z": 48,
           "angle": -15,
-          "radial_width_mm": 6.012017527903785
+          "radial_width_mm": 7.215166261737002
         },
         {
           "z": 48,
           "angle": 0,
-          "radial_width_mm": 6.103613631384476
+          "radial_width_mm": 6.815014534271356
         },
         {
           "z": 48,
           "angle": 15,
-          "radial_width_mm": 6.012017527903787
+          "radial_width_mm": 7.21516626173702
         },
         {
           "z": 48,
           "angle": 30,
-          "radial_width_mm": 5.762126339085519
+          "radial_width_mm": 7.243268555152014
         },
         {
           "z": 48,
           "angle": 45,
-          "radial_width_mm": 5.412588322864984
+          "radial_width_mm": 6.684487070541461
         },
         {
           "z": 48,
           "angle": 60,
-          "radial_width_mm": 5.0326306378669585
+          "radial_width_mm": 5.73165352216121
         },
         {
           "z": 48,
@@ -1434,47 +1437,47 @@
         {
           "z": 54,
           "angle": -60,
-          "radial_width_mm": 5.791235598006976
+          "radial_width_mm": 7.426257494570505
         },
         {
           "z": 54,
           "angle": -45,
-          "radial_width_mm": 5.030039385191072
+          "radial_width_mm": 10.373307668488833
         },
         {
           "z": 54,
           "angle": -30,
-          "radial_width_mm": 5.105955183856096
+          "radial_width_mm": 12.782186754798811
         },
         {
           "z": 54,
           "angle": -15,
-          "radial_width_mm": 5.231402798709301
+          "radial_width_mm": 10.635575940313682
         },
         {
           "z": 54,
           "angle": 0,
-          "radial_width_mm": 5.278613631384488
+          "radial_width_mm": 9.874650750057299
         },
         {
           "z": 54,
           "angle": 15,
-          "radial_width_mm": 5.231402798709301
+          "radial_width_mm": 10.635575940313682
         },
         {
           "z": 54,
           "angle": 30,
-          "radial_width_mm": 5.105955183856096
+          "radial_width_mm": 12.782186754798808
         },
         {
           "z": 54,
           "angle": 45,
-          "radial_width_mm": 5.030039385191072
+          "radial_width_mm": 10.373307668488833
         },
         {
           "z": 54,
           "angle": 60,
-          "radial_width_mm": 5.791235598006976
+          "radial_width_mm": 7.4262574945705015
         },
         {
           "z": 54,
@@ -1499,47 +1502,47 @@
         {
           "z": 60,
           "angle": -60,
-          "radial_width_mm": 6.945480344107095
+          "radial_width_mm": 8.389193289611955
         },
         {
           "z": 60,
           "angle": -45,
-          "radial_width_mm": 6.950135637952966
+          "radial_width_mm": 12.645679849746239
         },
         {
           "z": 60,
           "angle": -30,
-          "radial_width_mm": 6.063857898937162
+          "radial_width_mm": 14.884780439469022
         },
         {
           "z": 60,
           "angle": -15,
-          "radial_width_mm": 6.945337043224104
+          "radial_width_mm": 13.044563236694568
         },
         {
           "z": 60,
           "angle": 0,
-          "radial_width_mm": 6.950000000000003
+          "radial_width_mm": 12.240597990333882
         },
         {
           "z": 60,
           "angle": 15,
-          "radial_width_mm": 6.945337043224104
+          "radial_width_mm": 13.044563236694568
         },
         {
           "z": 60,
           "angle": 30,
-          "radial_width_mm": 6.063857898937162
+          "radial_width_mm": 14.884780439469022
         },
         {
           "z": 60,
           "angle": 45,
-          "radial_width_mm": 6.950135637952966
+          "radial_width_mm": 12.645679849746239
         },
         {
           "z": 60,
           "angle": 60,
-          "radial_width_mm": 6.945480344107095
+          "radial_width_mm": 8.389193289611955
         },
         {
           "z": 60,
@@ -1552,7 +1555,7 @@
           "radial_width_mm": 6.068448187794221
         }
       ],
-      "lower_channel_width_mm": 9.993332534951481,
+      "lower_channel_width_mm": 9.993332534951474,
       "lower_channel_section": {
         "z": 12,
         "y": -8
@@ -1581,32 +1584,32 @@
         {
           "test": "corner_d21.5_offset-0.3",
           "result": "blocked",
-          "interference_mm3": 6.632739373751136
+          "interference_mm3": 6.632739373751354
         },
         {
           "test": "corner_d21.5_offset0",
           "result": "blocked",
-          "interference_mm3": 4.700354507273122
+          "interference_mm3": 4.700354507273667
         },
         {
           "test": "corner_d21.5_offset0.3",
           "result": "blocked",
-          "interference_mm3": 6.632739373750768
+          "interference_mm3": 6.6327393737508515
         },
         {
           "test": "corner_d21.3_offset-0.3",
           "result": "blocked",
-          "interference_mm3": 5.286181304208105
+          "interference_mm3": 5.2861813042096895
         },
         {
           "test": "corner_d21.3_offset0",
           "result": "blocked",
-          "interference_mm3": 2.680517402959739
+          "interference_mm3": 2.680517402959321
         },
         {
           "test": "corner_d21.3_offset0.3",
           "result": "blocked",
-          "interference_mm3": 5.28618130420849
+          "interference_mm3": 5.286181304207442
         }
       ]
     },
@@ -1618,9 +1621,10 @@
     },
     "p1-roof-mount-stock.stl": {
       "surface_areas_mm2": {
-        "other_sloping": 512.6366979794243,
-        "pylon_sloping": 51.718441104333166,
-        "pylon_horizontal": 69.68235621581255
+        "other_sloping": 2583.8399317300386,
+        "pylon_lip_horizontal": 158.9145124965525,
+        "pylon_horizontal": 69.68235621581253,
+        "pylon_sloping": 51.71844110433317
       },
       "screw_tool_access": [
         {
@@ -1648,6 +1652,7 @@
           "result": "clear"
         }
       ],
+      "seat_pad_solid_sections": 183,
       "root_sections": [
         {
           "z": 8,
@@ -1863,47 +1868,47 @@
         {
           "z": 48,
           "angle": -60,
-          "radial_width_mm": 5.8123625097537355
+          "radial_width_mm": 6.147650550955068
         },
         {
           "z": 48,
           "angle": -45,
-          "radial_width_mm": 6.190297673448377
+          "radial_width_mm": 6.989077014627716
         },
         {
           "z": 48,
           "angle": -30,
-          "radial_width_mm": 6.539700084415367
+          "radial_width_mm": 7.606888196773255
         },
         {
           "z": 48,
           "angle": -15,
-          "radial_width_mm": 6.789436205815537
+          "radial_width_mm": 7.740048787678388
         },
         {
           "z": 48,
           "angle": 0,
-          "radial_width_mm": 6.879613631384487
+          "radial_width_mm": 7.511185959342157
         },
         {
           "z": 48,
           "angle": 15,
-          "radial_width_mm": 6.789436205815537
+          "radial_width_mm": 7.740048787678386
         },
         {
           "z": 48,
           "angle": 30,
-          "radial_width_mm": 6.539700084415367
+          "radial_width_mm": 7.606888196773255
         },
         {
           "z": 48,
           "angle": 45,
-          "radial_width_mm": 6.190297673448375
+          "radial_width_mm": 6.989077014627713
         },
         {
           "z": 48,
           "angle": 60,
-          "radial_width_mm": 5.8123625097537355
+          "radial_width_mm": 6.147650550955068
         },
         {
           "z": 48,
@@ -1928,47 +1933,47 @@
         {
           "z": 54,
           "angle": -60,
-          "radial_width_mm": 5.854252383725911
+          "radial_width_mm": 6.686641193888408
         },
         {
           "z": 54,
           "angle": -45,
-          "radial_width_mm": 5.736972160372139
+          "radial_width_mm": 9.284873396424263
         },
         {
           "z": 54,
           "angle": -30,
-          "radial_width_mm": 5.905297699672
+          "radial_width_mm": 12.015376003104649
         },
         {
           "z": 54,
           "angle": -15,
-          "radial_width_mm": 6.026957009596768
+          "radial_width_mm": 10.630974094141049
         },
         {
           "z": 54,
           "angle": 0,
-          "radial_width_mm": 6.0726136313844705
+          "radial_width_mm": 10.074650750057302
         },
         {
           "z": 54,
           "angle": 15,
-          "radial_width_mm": 6.026957009596768
+          "radial_width_mm": 10.630974094141049
         },
         {
           "z": 54,
           "angle": 30,
-          "radial_width_mm": 5.905297699672
+          "radial_width_mm": 12.015376003104645
         },
         {
           "z": 54,
           "angle": 45,
-          "radial_width_mm": 5.736972160372139
+          "radial_width_mm": 9.284873396424263
         },
         {
           "z": 54,
           "angle": 60,
-          "radial_width_mm": 5.854252383725911
+          "radial_width_mm": 6.6866411938884065
         },
         {
           "z": 54,
@@ -1993,47 +1998,47 @@
         {
           "z": 60,
           "angle": -60,
-          "radial_width_mm": 6.59682332757242
+          "radial_width_mm": 7.23475049003985
         },
         {
           "z": 60,
           "angle": -45,
-          "radial_width_mm": 6.600095334104098
+          "radial_width_mm": 10.141769325406148
         },
         {
           "z": 60,
           "angle": -30,
-          "radial_width_mm": 6.59676209802107
+          "radial_width_mm": 13.919052646823967
         },
         {
           "z": 60,
           "angle": -15,
-          "radial_width_mm": 6.596722607523232
+          "radial_width_mm": 11.889961390316092
         },
         {
           "z": 60,
           "angle": 0,
-          "radial_width_mm": 6.6000000000000085
+          "radial_width_mm": 11.290597990333879
         },
         {
           "z": 60,
           "angle": 15,
-          "radial_width_mm": 6.596722607523232
+          "radial_width_mm": 11.889961390316092
         },
         {
           "z": 60,
           "angle": 30,
-          "radial_width_mm": 6.59676209802107
+          "radial_width_mm": 13.919052646823967
         },
         {
           "z": 60,
           "angle": 45,
-          "radial_width_mm": 6.600095334104098
+          "radial_width_mm": 10.141769325406148
         },
         {
           "z": 60,
           "angle": 60,
-          "radial_width_mm": 6.59682332757242
+          "radial_width_mm": 7.23475049003985
         },
         {
           "z": 60,
@@ -2052,7 +2057,7 @@
     },
     "p1-coupon-seat.stl": {
       "surface_areas_mm2": {
-        "other_sloping": 512.6366979794245
+        "other_sloping": 764.6070886074672
       },
       "screw_tool_access": [
         {
@@ -2079,14 +2084,15 @@
           "test": "screw_1_shift_3.0_tool_d15",
           "result": "clear"
         }
-      ]
+      ],
+      "seat_pad_solid_sections": 183
     }
   },
   "models": {
     "p1-roof-mount-n-type.stl": {
       "antenna": "alfa",
       "part": "mount",
-      "triangles": 93982,
+      "triangles": 91666,
       "bounds": [
         [
           -100.0,
@@ -2095,26 +2101,30 @@
         ],
         [
           100.0,
-          100.0,
-          68.0
+          112.11970442533493,
+          70.9428291246295
         ]
+      ],
+      "first_layer_size": [
+        200.0,
+        236.15324183654786
       ],
       "size": [
         200.0,
-        241.5,
-        68.0
+        253.61970442533493,
+        70.9428291246295
       ],
-      "volume_mm3": 399471.68084081635,
+      "volume_mm3": 472315.10105178825,
       "components": 1,
-      "near_zero_area_triangles": 0,
-      "elevated_downward_flat_area_mm2": 147.51924782437573,
-      "sha256": "b2966a4cb7baf4e17a8f9ce6b3ee5ce8f0964e23008006e0ec81d6b8f2a8e4be",
+      "near_zero_area_triangles": 7,
+      "elevated_downward_flat_area_mm2": 383.3002362128855,
+      "sha256": "5d1a68ac5cb26b320535e3dc2e9d3bffb621f80580e21753835c0d87645a808c",
       "render_attempts": 1
     },
     "p1-coupon-pylon.stl": {
       "antenna": "alfa",
       "part": "coupon",
-      "triangles": 40792,
+      "triangles": 38830,
       "bounds": [
         [
           -26.7171375,
@@ -2124,19 +2134,23 @@
         [
           26.7171375,
           44.452749999999995,
-          68.0
+          70.9428291246295
         ]
+      ],
+      "first_layer_size": [
+        53.434275,
+        56.60599183654786
       ],
       "size": [
         53.434275,
         61.952749999999995,
-        68.0
+        70.9428291246295
       ],
-      "volume_mm3": 61291.17406238276,
+      "volume_mm3": 68035.5622915352,
       "components": 1,
-      "near_zero_area_triangles": 0,
-      "elevated_downward_flat_area_mm2": 147.51924782437575,
-      "sha256": "a062c53da20f2bf7a69f0cf6a25969cd14d0a4e5c1ba170310fc99fde18632f9",
+      "near_zero_area_triangles": 5,
+      "elevated_downward_flat_area_mm2": 383.3002362128855,
+      "sha256": "a0cfdaf933230d3549a18ba439f4475e7606563ae43fb5b2297a2d50f76bf8cb",
       "render_attempts": 1
     },
     "p1-coupon-front-foot.stl": {
@@ -2155,22 +2169,26 @@
           24.0
         ]
       ],
+      "first_layer_size": [
+        49.0,
+        49.0
+      ],
       "size": [
         49.0,
         49.0,
         24.0
       ],
-      "volume_mm3": 20880.468331439206,
+      "volume_mm3": 20880.468331439246,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "6dcd132ee0e73c634995cc9285aa60e7076a07fdadb4ebcde1065c3c0d4f0aad",
+      "sha256": "31c3961d63ca14e227a8737a44b01cf28c6a023a9d679dc7c54a9050b95c03a7",
       "render_attempts": 1
     },
     "p1-coupon-rear-right-foot.stl": {
       "antenna": "alfa",
       "part": "rear_foot_coupon",
-      "triangles": 7136,
+      "triangles": 7116,
       "bounds": [
         [
           -25.0,
@@ -2183,22 +2201,26 @@
           18.0
         ]
       ],
+      "first_layer_size": [
+        49.0,
+        49.0
+      ],
       "size": [
         49.0,
         49.0,
         18.0
       ],
-      "volume_mm3": 31334.827620483073,
+      "volume_mm3": 31334.82762048283,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "ac845ac862fc5cc70377cc1f3ff9f2f2b9c20f10a43042854de28c20e53d3ec4",
+      "sha256": "8615d0d26b79c6c557a7ef968404871db1e32b8cdee820a70edadca9c925b4b9",
       "render_attempts": 1
     },
     "p1-roof-mount-stock.stl": {
       "antenna": "stock",
       "part": "mount",
-      "triangles": 86392,
+      "triangles": 83796,
       "bounds": [
         [
           -100.0,
@@ -2207,26 +2229,30 @@
         ],
         [
           100.0,
-          101.1,
-          68.0
+          112.11970442533493,
+          70.9428291246295
         ]
+      ],
+      "first_layer_size": [
+        200.0,
+        227.67452458841848
       ],
       "size": [
         200.0,
-        231.6,
-        68.0
+        242.61970442533493,
+        70.9428291246295
       ],
-      "volume_mm3": 382192.05059616116,
+      "volume_mm3": 452855.9242363065,
       "components": 1,
       "near_zero_area_triangles": 0,
-      "elevated_downward_flat_area_mm2": 69.68235621581255,
-      "sha256": "c96e7b9a2abd1907473308363c17f222ab392a85c112f864468e470bb195828c",
+      "elevated_downward_flat_area_mm2": 228.59686871236488,
+      "sha256": "1c5daf6c29b315a4a4955bb65cb1fe7a3b5678bb9ff67c41b50382c0a16e8663",
       "render_attempts": 1
     },
     "p1-coupon-rear-left-foot.stl": {
       "antenna": "alfa",
       "part": "rear_left_foot_coupon",
-      "triangles": 7254,
+      "triangles": 7226,
       "bounds": [
         [
           -24.0,
@@ -2239,44 +2265,52 @@
           18.0
         ]
       ],
+      "first_layer_size": [
+        49.0,
+        49.0
+      ],
       "size": [
         49.0,
         49.0,
         18.0
       ],
-      "volume_mm3": 31334.827620483004,
+      "volume_mm3": 31334.82762048286,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "67ae66bc4cb8825ce1b3f3bb5e67373f2abb02cabd9ea72741b7226daf7669e8",
+      "sha256": "9c6550f412233c860280f9a8d5ad610a48410694268c050f8c48bd95b345ea5a",
       "render_attempts": 1
     },
     "p1-coupon-seat.stl": {
       "antenna": "alfa",
       "part": "seat_coupon",
-      "triangles": 3984,
+      "triangles": 4540,
       "bounds": [
         [
-          -22.0,
+          -23.0,
           -28.5,
           0.0
         ],
         [
-          22.0,
+          23.0,
           51.5,
-          16.650331887732875
+          16.654721002782395
         ]
       ],
-      "size": [
-        44.0,
-        80.0,
-        16.650331887732875
+      "first_layer_size": [
+        46.0,
+        80.0
       ],
-      "volume_mm3": 34400.51318622523,
+      "size": [
+        46.0,
+        80.0,
+        16.654721002782395
+      ],
+      "volume_mm3": 35408.91081542078,
       "components": 1,
       "near_zero_area_triangles": 0,
       "elevated_downward_flat_area_mm2": 0,
-      "sha256": "81305e22092d6598a67ab39d4bb7c162d304584676f03293703ceb602128af33",
+      "sha256": "c08ccc3a8c00d7ce8fc94e709f048020d08a6e65086935dc37f558cfed909504",
       "render_attempts": 1
     }
   },
@@ -2288,6 +2322,42 @@
     {
       "antenna": "stock",
       "result": "empty"
+    }
+  ],
+  "node_capture_checks": [
+    {
+      "antenna": "alfa",
+      "test": "insertion_0_to_7_degrees",
+      "result": "empty"
+    },
+    {
+      "antenna": "alfa",
+      "test": "rock_-1.2_degrees",
+      "result": "blocked",
+      "interference_mm3": 118.24709810762198
+    },
+    {
+      "antenna": "alfa",
+      "test": "rock_1.2_degrees",
+      "result": "blocked",
+      "interference_mm3": 59.37602987684605
+    },
+    {
+      "antenna": "stock",
+      "test": "insertion_0_to_7_degrees",
+      "result": "empty"
+    },
+    {
+      "antenna": "stock",
+      "test": "rock_-1.2_degrees",
+      "result": "blocked",
+      "interference_mm3": 118.24709810762198
+    },
+    {
+      "antenna": "stock",
+      "test": "rock_1.2_degrees",
+      "result": "blocked",
+      "interference_mm3": 39.70943359032973
     }
   ]
 }
